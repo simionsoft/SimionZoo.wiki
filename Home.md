@@ -1,7 +1,7 @@
 # RL-Simion modules:
 
 ## RL-Simion
-Main application. The .exe generated is passed the name of a parameter file (.txt) and runs the experiment. Each experiment consists on an **environment **(with a reward function), a **SimGod **in charge of controlling the environment, and a **parameter scheduler** that updates parameters following some anhealing procedure.
+Main application. The .exe generated is passed the name of a parameter file (.txt) and runs the experiment. Each experiment consists on an environment (with a reward function), a SimGod in charge of controlling the environment, and a parameter scheduler that updates parameters following some anhealing procedure.
 
 The SimGod can run in any of these possible configurations:
 
@@ -16,7 +16,13 @@ An experiment is configured using a text file that represents a tree of paramete
 * Experiment (the parameters of the experiment itself)
 * ParameterScheduler
 
-Nodes may have children nodes, and a node's parameters depend on the parent's parameters. For example, a TD-Lambda critic does not have a Beta parameter, whereas a TDC-Lambda critic does.
+Nodes may have children nodes, and a node's parameters depend on the parent's parameters. For example, a TD-Lambda critic does not have a Beta parameter, whereas a TDC-Lambda critic does. Parameter names are prefixed with the complete "path" and values are given in the same line after " : ". For example,
+
+    SIMGOD/TYPE : ACTOR-CRITIC
+    SIMGOD/ACTOR/ALGORITHM : CACLA
+    SIMGOD/ACTOR/NUM_OUTPUTS : 2
+    SIMGOD/ACTOR/POLICY_RBF_VARIABLES_0 : omega_r(10000-c)//omega_r(80-c),d_omega_r(80-c),T_g(80),E_p(80-c)
+    SIMGOD/ACTOR/POLICY_RBF_VARIABLES_1 : omega_r(80-c),d_omega_r(80-c),T_g(80),E_p(80-c)
 
 ## Badger
 This application generates batches of experiments and runs them. The parameters of the application are set in  Badger-parameters.txt, where several experiment files can be defined under key BADGER/EXPERIMENTS.
@@ -40,10 +46,16 @@ This is the base configuration file. Children will inherit its parameters and ov
 * BADGER/EXE_FILE : ..\Release\RLSimion.exe
 The application executable to be run. For example, a single experiment could first define a batch of experiments with ControllerToAC, and then some more experiments with RL-Simion.
 
-The intermediate files are saved to /config/badgers
+The intermediate files are saved to /config/badgers.
+
+## RLSimion-Lib
+The main functionalities of RL-Simion are implemented in this static library (/debug/RLSimion-Lib.exe or /release/RLSimion-Lib.exe), which RL-Simion is linked to.
 
 ## ControllerToAC
+This application takes a controller and an actor, and outputs the policy function (using the actor's parameters) that approximates the controller.
+
 ## CompareControllerAndActor
+This application
 
 # Main directory structure:
 
