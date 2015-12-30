@@ -21,8 +21,10 @@ Nodes may have children nodes, and a node's parameters depend on the parent's pa
     SIMGOD/TYPE : ACTOR-CRITIC
     SIMGOD/ACTOR/ALGORITHM : CACLA
     SIMGOD/ACTOR/NUM_OUTPUTS : 2
-    SIMGOD/ACTOR/POLICY_RBF_VARIABLES_0 : omega_r(10000-c)//omega_r(80-c),d_omega_r(80-c),T_g(80),E_p(80-c)
+    SIMGOD/ACTOR/POLICY_RBF_VARIABLES_0 : omega_r(10000-c)
     SIMGOD/ACTOR/POLICY_RBF_VARIABLES_1 : omega_r(80-c),d_omega_r(80-c),T_g(80),E_p(80-c)
+
+Note: Anything after a comment ("//") is disregarded.
 
 ## Badger
 This application generates batches of experiments and runs them. The parameters of the application are set in  Badger-parameters.txt, where several experiment files can be defined under key BADGER/EXPERIMENTS.
