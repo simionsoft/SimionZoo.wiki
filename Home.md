@@ -22,15 +22,15 @@ Nodes may have children nodes, and a node's parameters depend on the parent's pa
 This application generates batches of experiments and runs them. The parameters of the application are set in  Badger-parameters.txt, where several experiment files can be defined under key BADGER/EXPERIMENTS.
 These experiment files use this format:
 
-{
- SIMGOD/ACTOR/ALGORITHM : CACLA
- {
-  SIMGOD/CRITIC/ALGORITHM : TD-Lambda
- }
- {
-  SIMGOD/CRITIC/ALGORITHM : True-online-TD-Lambda
- }
-}
+    {
+     SIMGOD/ACTOR/ALGORITHM : CACLA
+     {
+      SIMGOD/CRITIC/ALGORITHM : TD-Lambda
+     }
+     {
+      SIMGOD/CRITIC/ALGORITHM : True-online-TD-Lambda
+     }
+    }
 
 Each node in the configuration tree represents a node with several parameters and childrens. In the previous example, an experiment would be run with a CACLA actor and a TD-Lambda critic, and another with a CACLA actor and a True-online-TD-Lambda critic. Parameters could be any of the application for which the batches are generated, or one of Badger's own changeable parameters:
 
