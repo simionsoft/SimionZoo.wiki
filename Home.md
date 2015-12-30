@@ -1,9 +1,47 @@
 # RL-Simion modules:
 
 ## RL-Simion
-Main application. The .exe generated is passed the name of 
+Main application. The .exe generated is passed the name of a parameter file (.txt) and runs the experiment. Each experiment consists on an **environment **(with a reward function), a **SimGod **in charge of controlling the environment, and a **parameter scheduler** that updates parameters following some anhealing procedure.
+
+The SimGod can run in any of these possible configurations:
+
+* Actor-only. This mode is meant to be used with non-learning controllers, e.g. a PID controller
+* Actor-critic. In this mode, the actor selects an action, the critic receives a reward and learns the value, and the actor improves the policy.
+* Actor-critic-controller. The controller is in charge of the behavior policy, and both actor and critic learn from the interaction between the controller and the environment.
+
+An experiment is configured using a text file that represents a tree of parameters. The main clases (nodes) are:
+
+* SimGod (the control structure)
+* World (the environment)
+* Experiment (the parameters of the experiment itself)
+* ParameterScheduler
+
+Nodes may have children nodes, and a node's parameters depend on the parent's parameters. For example, a TD-Lambda critic does not have a Beta parameter, whereas a TDC-Lambda critic does.
 
 ## Badger
+This application generates batches of experiments and runs them. The parameters of the application are set in  Badger-parameters.txt, where several experiment files can be defined under key BADGER/EXPERIMENTS.
+These experiment files use this format:
+
+{
+ SIMGOD/ACTOR/ALGORITHM : CACLA
+ {
+  SIMGOD/CRITIC/ALGORITHM : TD-Lambda
+ }
+ {
+  SIMGOD/CRITIC/ALGORITHM : True-online-TD-Lambda
+ }
+}
+
+Each node in the configuration tree represents a node with several parameters and childrens. In the previous example, an experiment would be run with a CACLA actor and a TD-Lambda critic, and another with a CACLA actor and a True-online-TD-Lambda critic. Parameters could be any of the application for which the batches are generated, or one of Badger's own changeable parameters:
+
+* BADGER/BASE_PARAMETER_FILE : ..\config\pitch\learn.txt
+This is the base configuration file. Children will inherit its parameters and overwrite them as needed.
+
+* BADGER/EXE_FILE : ..\Release\RLSimion.exe
+The application executable to be run. For example, a single experiment could first define a batch of experiments with ControllerToAC, and then some more experiments with RL-Simion.
+
+The intermediate files are saved to /config/badgers
+
 ## ControllerToAC
 ## CompareControllerAndActor
 
