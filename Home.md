@@ -57,7 +57,7 @@ The main functionalities of RL-Simion are implemented in this static library (/d
 This application takes a controller and an actor, and outputs the policy function (using the actor's parameters) that approximates the controller.
 
 ## CompareControllerAndActor
-This application
+This application compares a controller and an actor using a random set of states, and outputs several statistics: maximum error, minimum error, average error, RMS error, ...
 
 # Main directory structure:
 
