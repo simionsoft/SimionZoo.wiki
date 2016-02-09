@@ -6,15 +6,15 @@
 
     -Name (string): the name to be exported as an XML tag  
 
-* INCLUDE : This is used to import class definitions from an external XML file. No attributes, the name of the file is the text value itself. There can be more than one INCLUDE node, 1st level children have to hang from the global root in the configuration application.  
+* INCLUDE : This is used to import class definitions from an external XML file. No attributes, the name of the file is the text value itself. There can be more than one INCLUDE node, 1st level children have to hang from the global root in the configuration application. These XML files can contain:  
 
-** CLASS : Definition of a reusable class.  
+    * CLASS : Definition of a reusable class.  
 
     Attributes:  
 
     -Name: the name of the class  
 
-** ENUMERATED: Definition of an enumerated type (list of strings). The enumerated values (val1, val2, ...) are defined: <VALUE>val1</VALUE> <VALUE>val2</VALUE>  
+    * ENUMERATED: Definition of an enumerated type (list of strings). The enumerated values (val1, val2, ...) are defined: <VALUE>val1</VALUE> <VALUE>val2</VALUE>  
 
     Attributes:  
 
