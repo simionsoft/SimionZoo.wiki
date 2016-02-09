@@ -10,15 +10,15 @@
 
     * CLASS : Definition of a reusable class.  
 
-    Attributes:  
+        Attributes:  
 
-    -Name: the name of the class  
+        -Name: the name of the class  
 
     * ENUMERATED: Definition of an enumerated type (list of strings). The enumerated values (val1, val2, ...) are defined: <VALUE>val1</VALUE> <VALUE>val2</VALUE>  
 
-    Attributes:  
+        Attributes:  
 
-    -Name: the name of the enumerated type  
+        -Name: the name of the enumerated type  
 
 * BRANCH : Deferred class definition. Instead of explicitly defining this node, we refer to a predefined class from some xml file (included with INCLUDED)  
 
