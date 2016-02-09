@@ -2,10 +2,11 @@
 * APP  
     Root node. All the elements hang from this one
     Attributes:  
-**.Name (string)  
+    ** Name (string)  
 * INCLUDE  
-    This is used to import class definitions from an external XML file
-*.BRANCH
+    This is used to import class definitions from an external XML file. No attributes, the name of the file is the text value itself.
+*.BRANCH  
+    **
 *.CHOICE
 *.CHOICE-ELEMENT
 *.DECIMAL-VALUE
