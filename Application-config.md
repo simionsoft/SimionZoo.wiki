@@ -8,11 +8,17 @@
 
 * INCLUDE : This is used to import class definitions from an external XML file. No attributes, the name of the file is the text value itself. There can be more than one INCLUDE node, 1st level children have to hang from the global root in the configuration application.  
 
-* CLASS : Definition of a reusable class.  
+** CLASS : Definition of a reusable class.  
 
     Attributes:  
 
-    -Name: the name to be exported as an XML tag  
+    -Name: the name of the class  
+
+** ENUMERATED: Definition of an enumerated type (list of strings). The enumerated values (val1, val2, ...) are defined: <VALUE>val1</VALUE> <VALUE>val2</VALUE>  
+
+    Attributes:  
+
+    -Name: the name of the enumerated type  
 
 * BRANCH : Deferred class definition. Instead of explicitly defining this node, we refer to a predefined class from some xml file (included with INCLUDED)  
 
