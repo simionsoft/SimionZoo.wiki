@@ -92,9 +92,7 @@
 
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
-* MULTI-VALUED  
-
-    Collection of instances a class. Interface: "add" and "remove"  
+* MULTI-VALUED : Collection of instances a class. Interface: "add" and "remove"  
 
     Attributes:  
 
@@ -104,9 +102,7 @@
 
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
-* XML-NODE-REF  
-
-    String contained in a list of strings loaded by a CHOICE node. This list (and the selected item) has to be refreshed each time the xml file is reloaded.  
+* XML-NODE-REF : String contained in a list of strings loaded by a CHOICE node. This list (and the selected item) has to be refreshed each time the xml file is reloaded.  
 
     Attributes:  
 
