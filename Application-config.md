@@ -12,7 +12,7 @@
         Attributes:  
         -Name: the name of the class  
 
-    * ENUMERATED: Definition of an enumerated type (list of strings). The enumerated values (val1, val2, ...) are defined: <VALUE>val1</VALUE> <VALUE>val2</VALUE>  
+    * ENUMERATED: Definition of an enumerated type (list of strings). The enumerated values (val1, val2, ...) are defined: `<VALUE>val1</VALUE> <VALUE>val2</VALUE>`  
 
         Attributes:  
         -Name: the name of the enumerated type  
@@ -86,7 +86,7 @@
     Attributes:  
 
     -Name: the name to be exported as an XML tag  
-    -Class: the name of the enumerated type. The definition of the enumerated type hangs from the node "ENUMERATED", and the values are tagged using VALUE: <VALUE>true</VALUE>,<VALUE>false</VALUE>.  
+    -Class: the name of the enumerated type. The definition of the enumerated type hangs from the node "ENUMERATED", and the values are tagged using VALUE: `<VALUE>true</VALUE>,<VALUE>false</VALUE>`.  
     -Default: default value. If it is not defined or the value isn't among the enumerated ones, the first enumerated value will be selected by default.  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
