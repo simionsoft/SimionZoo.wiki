@@ -42,7 +42,7 @@
 
     -Name: the name to be exported as an XML tag  
     -Default: default value. If it is not defined, the default value will be 0.0.  
-    -Optional: is this parameter optional?
+    -Optional: is this parameter optional?  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element.  
 
 * INTEGER-VALUE : Decimal value. It can be a constant value or scheduled.  
