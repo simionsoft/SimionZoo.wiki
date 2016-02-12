@@ -1,12 +1,12 @@
 #RLSimion.xml  
 
-* APP : Root node. All the elements hang from this one  
+* APP : Root node. All the elements hang from this one.  
 
     Attributes:  
 
     -Name (string): the name to be exported as an XML tag  
 
-* INCLUDE : This is used to import class definitions from an external XML file. No attributes, the name of the file is the text value itself. There can be more than one INCLUDE node, 1st level children have to hang from the global root in the configuration application. These XML files can contain:  
+* INCLUDE : This is used to import class definitions from an external XML file. No attributes, the name of the file is the text value itself. There can be more than one INCLUDE node. These XML files can contain:  
 
     * CLASS : Definition of a reusable class.  
 
