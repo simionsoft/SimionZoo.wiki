@@ -104,4 +104,4 @@
     Attributes:  
 
     -XMLFile: name given to a xml tree in memory (i.e. "WORLD-DEFINITION") from which the list of values is retrieved  
-    -Child: the name of a 1st-level child whose children will populate the list of possible values (i.e. "STATE")  
+    -HangingFrom: the name of a 1st-level child whose children will populate the list of possible values (i.e. "STATE")  
