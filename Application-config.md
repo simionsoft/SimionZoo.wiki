@@ -18,13 +18,13 @@
         -Name: the name of the enumerated type  
   
         Example:  
-        `<ENUMERATED-TYPES>´  
+        `<ENUMERATED-TYPES>`  
             `<ENUMERATION Name="DISTRIBUTIONS">`  
                 `<VALUE>linear</VALUE>`  
                 `<VALUE>quadratic</VALUE>`  
-            `</ENUMERATION>
+            `</ENUMERATION>`
             `...
-        `</ENUMERATED-TYPES>´  
+        `</ENUMERATED-TYPES>`  
 
 * BRANCH : Deferred class definition. Instead of explicitly defining this node, we refer to a predefined class from some xml file (included with INCLUDED)  
 
