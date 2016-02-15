@@ -12,7 +12,7 @@
         Attributes:  
         -Name: the name of the class  
 
-    * ENUMERATED: Definition of an enumerated type (list of strings). The enumerated values (val1, val2, ...) are defined: `<VALUE>val1</VALUE> <VALUE>val2</VALUE>`  
+    * ENUMERATED: Definition of an enumerated type (list of strings). The enumerated types (`<ENUMERATION>`) are enclosed in a `<ENUMERATED-TYPES>` node and the values within the enumerated type are defined: `<VALUE>val1</VALUE> <VALUE>val2</VALUE>`  
 
         Attributes:  
         -Name: the name of the enumerated type  
