@@ -90,13 +90,13 @@
     -Default: default value. If it is not defined or the value isn't among the enumerated ones, the first enumerated value will be selected by default.  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
-* MULTI-VALUED : Collection of instances a class. Interface: "add" and "remove"  
+* MULTI-VALUED : Collection of instances a class. No child. Interface: "add" and "remove"  
 
     Attributes:  
 
     -Name: the name to be exported as an XML tag  
     -Class: the name of the class.  
-    -Optional: is this parameter optional?
+    -Optional: is this parameter optional?  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
 * XML-NODE-REF : String contained in a list of strings loaded by a CHOICE node. This list (and the selected item) has to be refreshed each time the xml file is reloaded.  
