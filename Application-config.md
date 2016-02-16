@@ -1,4 +1,6 @@
-#RLSimion.xml  
+#<App>.xml  
+
+The schemas of both <app>.xml and definitions are defined in app.xsd and definitions.xsd  
 
 * APP : Root node. All the elements hang from this one.  
 
