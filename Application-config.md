@@ -33,7 +33,9 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     Attributes:  
 
     -Name: the name to be exported as an XML tag  
+    -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element.
     -Class: name of the class that defines this branch  
+    -Optional: is this parameter optional?  
 
 * CHOICE : Among several elements, only one is selected. Optionally, depending on the option selected, a different XML file will be loaded and a name will be associated to it. The goal is to dynamically define classes depending on a selected option.  
 
