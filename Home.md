@@ -1,7 +1,7 @@
 # RL-Simion modules:
 
 ## RL-Simion
-Main application. The .exe generated is passed the name of a parameter file (.txt) and runs the experiment. Each experiment consists on an environment (with a reward function), a SimGod in charge of controlling the environment, and a parameter scheduler that updates parameters following some anhealing procedure.
+Main application. The second parameter passed to the executable (arv[1]) is the name of an XML parameter file (.xml), which is used to configure the complete experiment. Each experiment consists of an environment (with a reward function), a experiment definition (number of steps per episode, number of episodes, ...), and a SimGod in charge of controlling the environment.
 
 The SimGod can run in any of these possible configurations:
 
@@ -14,50 +14,20 @@ An experiment is configured using a text file that represents a tree of paramete
 * SimGod (the control structure)
 * World (the environment)
 * Experiment (the parameters of the experiment itself)
-* ParameterScheduler
 
-Nodes may have children nodes, and a node's parameters depend on the parent's parameters. For example, a TD-Lambda critic does not have a Beta parameter, whereas a TDC-Lambda critic does. Parameter names are prefixed with the complete "path" and values are given in the same line after " : ". For example,
+Nodes may have children nodes, and a node's parameters depend on the parent's parameters. For example, a TD-Lambda critic does not have a Beta parameter, whereas a TDC-Lambda critic does. This hierarchy of parameters is defined in the app.xml and definitions.xml, which are expected to validate using app.xsd and definitions.xsd.
 
-    SIMGOD/TYPE : ACTOR-CRITIC
-    SIMGOD/ACTOR/ALGORITHM : CACLA
-    SIMGOD/ACTOR/NUM_OUTPUTS : 2
-    SIMGOD/ACTOR/POLICY_RBF_VARIABLES_0 : omega_r(10000-c)
-    SIMGOD/ACTOR/POLICY_RBF_VARIABLES_1 : omega_r(80-c),d_omega_r(80-c),T_g(80),E_p(80-c)
-
-Note: Anything after a comment ("//") is disregarded.
-
-## Badger
-This application generates batches of experiments and runs them. The parameters of the application are set in  Badger-parameters.txt, where several experiment files can be defined under key BADGER/EXPERIMENTS.
-These experiment files use this format:
-
-    {
-     SIMGOD/ACTOR/ALGORITHM : CACLA
-     {
-      SIMGOD/CRITIC/ALGORITHM : TD-Lambda
-     }
-     {
-      SIMGOD/CRITIC/ALGORITHM : True-online-TD-Lambda
-     }
-    }
-
-Each node in the configuration tree represents a node with several parameters and childrens. In the previous example, an experiment would be run with a CACLA actor and a TD-Lambda critic, and another with a CACLA actor and a True-online-TD-Lambda critic. Parameters could be any of the application for which the batches are generated, or one of Badger's own changeable parameters:
-
-* BADGER/BASE_PARAMETER_FILE : ..\config\pitch\learn.txt
-This is the base configuration file. Children will inherit its parameters and overwrite them as needed.
-
-* BADGER/EXE_FILE : ..\Release\RLSimion.exe
-The application executable to be run. For example, a single experiment could first define a batch of experiments with ControllerToAC, and then some more experiments with RL-Simion.
-
-The intermediate files are saved to /config/badgers.
+## AppXML (Badger)
+This application generates batches of experiments and runs them. This module is being restructured from scratch to allow the use of XML files as input of the menu itself and as the output provided to the executable being configured (RLSimion, ControllerToVFAPolicy, ...).
 
 ## RLSimion-Lib
-The main functionalities of RL-Simion are implemented in this static library (/debug/RLSimion-Lib.exe or /release/RLSimion-Lib.exe), which RL-Simion is linked to.
+The main functionalities of RL-Simion are implemented in this static library (/debug/RLSimion-Lib.lib or /release/RLSimion-Lib.lib), which all the other applications are linked to.
 
-## ControllerToAC
-This application takes a controller and an actor, and outputs the policy function (using the actor's parameters) that approximates the controller.
+## ControllerToVFAPolicy
+This application takes a controller and the parametrization of a (possibly multi-output) VFA Policy, and outputs the policy function that approximates the controller.
 
 ## CompareControllerAndActor
-This application compares a controller and an actor using a random set of states, and outputs several statistics: maximum error, minimum error, average error, RMS error, ...
+This application compares a controller and an actor using a random set of states, and outputs several statistics: maximum error, minimum error, average error, RMS error, ... needs to be restructured to use the XML config files
 
 # Main directory structure:
 
@@ -71,9 +41,6 @@ Value functions and policies are stored in this directory. Value functions can b
 
 ## /config
 Configuration files
-
-### /config/wind-turbine, /config/pitch, ....
-Here we store the configuration files for each environment: wind-turbine, pitch-control, etc...
 
 ### /config/badgers
 In this directory, Badger saves the temporary configuration files to be run before starting spawning processes. Each process will use a different temporary configuration file.
