@@ -33,6 +33,7 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     Attributes:  
 
     -Name: the name to be exported as an XML tag  
+    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element.
     -Class: name of the class that defines this branch  
     -Optional: is this parameter optional?  
