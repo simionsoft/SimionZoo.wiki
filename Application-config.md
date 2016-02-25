@@ -5,7 +5,7 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
 * APP : Root node. All the elements hang from this one.  
 
     Attributes:  
-    -Name (string): the name to be exported as an XML tag  
+    -Name (string): the name of the root node in the exported XML configuration file  
 
 * INCLUDE : This is used to import class definitions from an external XML file. No attributes, the name of the file is the text value itself. There can be more than one INCLUDE node. These XML files can contain:  
 
@@ -32,7 +32,7 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
 
     Attributes:  
 
-    -Name: the name to be exported as an XML tag  
+    -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
     -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element.
     -Class: name of the class that defines this branch  
@@ -42,73 +42,83 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
 
     Attributes:  
 
+    -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
+    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -LoadXML [optional]: name given to the XML. If the attribute doesn't exist, no XML will be loaded.  
     -Default: default value (index). If it is not defined, the first choice-element will be selected by default.  
 
 * CHOICE-ELEMENT : Entries on a CHOICE. Defined via children (branches and values).  
 
-    -Name: name displayed in the parent's list of children  
+    -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
+    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -XML: XML file to be loaded when this child is selected  
+    -Class: The name of this node's class  
 
-* DECIMAL-VALUE : Decimal value. It can be a constant value or scheduled.  
+* DECIMAL-VALUE : A constant real value.  
 
     Attributes:  
 
-    -Name: the name to be exported as an XML tag  
+    -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
+    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Default: default value. If it is not defined, the default value will be 0.0.  
     -Optional: is this parameter optional?  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element.  
 
-* INTEGER-VALUE : Decimal value. It can be a constant value or scheduled.  
+* INTEGER-VALUE : Constant integer value.  
 
     Attributes:  
 
-    -Name: the name to be exported as an XML tag  
+    -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
+    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Default: default value. If it is not defined, the default value will be 0.  
     -Optional: is this parameter optional?
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
-* STRING-VALUE : String value. It can be a constant value or scheduled.  
+* STRING-VALUE : Constant string value.  
 
     Attributes:  
 
-    -Name: the name to be exported as an XML tag  
+    -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
+    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Default: default value. If it is not defined, the default value will be a null string.  
     -Optional: is this parameter optional?
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
-* FILE-PATH-VALUE : Path to a file.  
+* FILE-PATH-VALUE : Path to a file (string).  
 
     Attributes:  
 
-    -Name: the name to be exported as an XML tag  
+    -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
+    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Default: default value. If it is not defined, the default value will be a null string.  
     -Optional: is this parameter optional?
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
-* DIR-PATH-VALUE : Path to a directory.  
+* DIR-PATH-VALUE : Path to a directory (string).  
 
     Attributes:  
 
-    -Name: the name to be exported as an XML tag  
+    -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
+    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Default: default value. If it is not defined, the default value will be a null string.  
     -Optional: is this parameter optional?
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
-* ENUM-VALUE : Value from an enumerated type (a list of strings with a name hanging from node "ENUMERATED").  
+* ENUM-VALUE : Value from an enumerated type.  
 
     Attributes:  
 
-    -Name: the name to be exported as an XML tag  
-    -Class: the name of the enumerated type. The definition of the enumerated type hangs from the node "ENUMERATED", and the values are tagged using VALUE: `<VALUE>true</VALUE>,<VALUE>false</VALUE>`.  
+    -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
+    -Class: the name of the enumerated type (these types hang from the `<ENUMERATED-TYPES/>` node). The possible values  hang from the enumerated-type node, and are tagged using VALUE: `<VALUE>true</VALUE>,<VALUE>false</VALUE>`.  
     -Default: default value. If it is not defined or the value isn't among the enumerated ones, the first enumerated value will be selected by default.  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
-* MULTI-VALUED : Collection of instances a class. No child. Interface: "add" and "remove"  
+* MULTI-VALUED : Collection of instances a class. No child. Interface: "+" and "-"  
 
     Attributes:  
 
-    -Name: the name to be exported as an XML tag  
+    -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
+    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Class: the name of the class.  
     -Optional: is this parameter optional?  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
@@ -117,5 +127,7 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
 
     Attributes:  
 
+    -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
+    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -XMLFile: name given to a xml tree in memory (i.e. "WORLD-DEFINITION") from which the list of values is retrieved  
     -HangingFrom: the name of a 1st-level child whose children will populate the list of possible values (i.e. "STATE")  
