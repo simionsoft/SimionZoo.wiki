@@ -36,6 +36,7 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element.
     -Class: name of the class that defines this branch  
+    -Window [optional]: window were the branch is to be edited. "New" value opens a new windows, if the attribute doesn't exist, the info is displayed on the same window.  
     -Optional: is this parameter optional?  
 
 * CHOICE : Among several elements, only one is selected. Optionally, depending on the option selected, a different XML file will be loaded and a name will be associated to it. The goal is to dynamically define classes depending on a selected option.  
