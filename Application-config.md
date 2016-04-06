@@ -120,7 +120,6 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
     -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Class: the name of the class.  
-    -Optional: is this parameter optional?  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
 * XML-NODE-REF : String contained in a list of strings loaded by a CHOICE node. This list (and the selected item) has to be refreshed each time the xml file is reloaded.  
