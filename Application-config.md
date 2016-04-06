@@ -91,7 +91,6 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
     -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Default: default value. If it is not defined, the default value will be a null string.  
-    -Optional: is this parameter optional?  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
 * DIR-PATH-VALUE : Path to a directory (string).  
@@ -101,7 +100,6 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
     -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Default: default value. If it is not defined, the default value will be a null string.  
-    -Optional: is this parameter optional?  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
 * ENUM-VALUE : Value from an enumerated type.  
