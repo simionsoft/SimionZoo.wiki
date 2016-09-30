@@ -54,7 +54,7 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     -XML: XML file to be loaded when this child is selected  
     -Class: The name of this node's class  
 
-* DECIMAL-VALUE : A constant real value.  
+* DOUBLE-VALUE : A constant real value.  
 
     Attributes:  
 
