@@ -14,19 +14,17 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
         Attributes:  
         -Name: the name of the class  
 
-    * ENUMERATED: Definition of an enumerated type (list of strings). The enumerated types (`<ENUMERATION>`) are enclosed in a `<ENUMERATED-TYPES>` node and the values within the enumerated type are defined: `<VALUE>val1</VALUE> <VALUE>val2</VALUE>`  
+    * ENUMERATION: Definition of an enumerated type (list of strings). The enumerated types are tagged `<ENUMERATION>`  and the values within these enumerated type are defined: `<VALUE>val1</VALUE> <VALUE>val2</VALUE>`  
 
         Attributes:  
         -Name: the name of the enumerated type  
   
         Example:  
-        `<ENUMERATED-TYPES>`  
-            `<ENUMERATION Name="DISTRIBUTIONS">`  
-                `<VALUE>linear</VALUE>`  
-                `<VALUE>quadratic</VALUE>`  
-            `</ENUMERATION>`  
-            `...`  
-        `</ENUMERATED-TYPES>`  
+        `<ENUMERATION Name="DISTRIBUTIONS">`  
+          `<VALUE>linear</VALUE>`  
+          `<VALUE>quadratic</VALUE>`  
+        `</ENUMERATION>`  
+        `...`  
 
 * BRANCH : Deferred class definition. Instead of explicitly defining this node, we refer to a predefined class from some xml file (included with INCLUDED)  
 
