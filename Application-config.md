@@ -33,7 +33,6 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     Attributes:  
 
     -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
-    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element.
     -Class: name of the class that defines this branch  
     -Window [optional]: window were the branch is to be edited. "New" value opens a new windows, if the attribute doesn't exist, the info is displayed on the same window.  
@@ -43,14 +42,12 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
 
     Attributes:  
 
-    -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
-    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
+    -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.   
     -LoadXML [optional]: name given to the XML. If the attribute doesn't exist, no XML will be loaded.  
 
 * CHOICE-ELEMENT : Entries on a CHOICE. Defined via children (branches and values).  
 
     -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
-    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -XML: XML file to be loaded when this child is selected  
     -Class: The name of this node's class  
 
@@ -59,7 +56,6 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     Attributes:  
 
     -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
-    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Default: default value. If it is not defined, the default value will be 0.0.  
     -Optional: is this parameter optional?  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element.  
@@ -69,7 +65,6 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     Attributes:  
 
     -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
-    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Default: default value. If it is not defined, the default value will be 0.  
     -Optional: is this parameter optional?  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
@@ -79,7 +74,6 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     Attributes:  
 
     -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
-    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Default: default value. If it is not defined, the default value will be a null string.  
     -Optional: is this parameter optional?  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
@@ -89,7 +83,6 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     Attributes:  
 
     -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
-    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Default: default value. If it is not defined, the default value will be a null string.  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
@@ -98,7 +91,6 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     Attributes:  
 
     -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
-    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Default: default value. If it is not defined, the default value will be a null string.  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
@@ -116,7 +108,6 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     Attributes:  
 
     -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
-    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -Class: the name of the class.  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
@@ -125,6 +116,5 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     Attributes:  
 
     -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
-    -XMLTag [optional]: if this attribute exists, then the set of xml tags are extracted from it instead of using the Name attribute. For example, it might be "tag1/tag2" and the contents would be enclosed `<tag1><tag2> ... </tag2></tag1>`  
     -XMLFile: name given to a xml tree in memory (i.e. "WORLD-DEFINITION") from which the list of values is retrieved  
     -HangingFrom: the name of a 1st-level child whose children will populate the list of possible values (i.e. "STATE")  
