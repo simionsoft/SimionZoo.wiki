@@ -1,23 +1,21 @@
-#<App>.xml  
-
-The schemas of both <app>.xml and definitions are defined in app.xsd and definitions.xsd  
+#XML elements in a Simion application input file
 
 * APP : Root node. All the elements hang from this one.  
 
     Attributes:  
-    -Name (string): the name of the root node in the exported XML configuration file  
+    - Name (string): the name of the root node in the exported XML configuration file  
 
 * INCLUDE : This is used to import class definitions from an external XML file. No attributes, the name of the file is the text value itself. There can be more than one INCLUDE node. These XML files can contain:  
 
     * CLASS : Definition of a reusable class.  
 
         Attributes:  
-        -Name: the name of the class  
+        - Name: the name of the class  
 
     * ENUMERATION: Definition of an enumerated type (list of strings). The enumerated types are tagged `<ENUMERATION>`  and the values within these enumerated type are defined: `<VALUE>val1</VALUE> <VALUE>val2</VALUE>`  
 
         Attributes:  
-        -Name: the name of the enumerated type  
+        - Name: the name of the enumerated type  
   
         Example:  
         `<ENUMERATION Name="DISTRIBUTIONS">`  
@@ -54,7 +52,16 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     Attributes:  
 
     -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
-    -Default: default value. If it is not defined, the default value will be 0.0.  
+    -Default: default value.  
+    -Optional: is this parameter optional?  
+    -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element.  
+
+* BOOL-VALUE : A constant bool value.  
+
+    Attributes:  
+
+    -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
+    -Default: default value.  
     -Optional: is this parameter optional?  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element.  
 
@@ -63,7 +70,7 @@ The schemas of both <app>.xml and definitions are defined in app.xsd and definit
     Attributes:  
 
     -Name: the name of the node. The default XML tag exported if attribute XMLTag doesn't exist.  
-    -Default: default value. If it is not defined, the default value will be 0.  
+    -Default: default value.  
     -Optional: is this parameter optional?  
     -Comment [optional]: explanatory short text to be displayed as help when the mouse is on the element  
 
