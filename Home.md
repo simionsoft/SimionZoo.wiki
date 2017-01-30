@@ -5,4 +5,4 @@ There are 3 main applications:
 - Herd agent: a C# Windows service that needs to be installed in those machines intended to work as slaves from Badger.
 
 Acknowledgements:
-Although not all the code has been written by me (check the commit log), this repository is maintained by me (Borja Fernández Gauna), so any question related to it can be directed to my email address: borja.fernandez'at'ehu.eus.
+The code features contributions from Unai Tercero (Badger and Herd Agent). The rest of the code has been written and is maintained by Borja Fernández-Gauna, so any question related to it can be directed to my email address: borja.fernandez'at'ehu.eus.
