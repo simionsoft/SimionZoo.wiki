@@ -1,4 +1,4 @@
-#XML elements in a Simion application input file
+#XML elements used to define configurable parameters in a Simion application
 
 * APP : Root node. All the elements hang from this one.  
 
