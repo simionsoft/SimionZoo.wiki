@@ -29,7 +29,7 @@ From this window, the user can design from scratch, load, save and launch experi
 
 In this window, the user can follow the progress, performance and the messages logged by the experiments being run.
 
-![Monitor window](https://ehubox.ehu.eus/index.php/s/OWtw5IrBwZwQAN0/download)
+![Monitor window](https://dl.dropboxusercontent/s/gvifxvkv1d40h2y/experiment-monitor-window.png?dl=0)
 
 ## Report viewer
 
