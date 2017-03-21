@@ -23,19 +23,19 @@ Badger has three main windows that allow to design an experiment, monitor it and
 
 From this window, the user can design from scratch, load, save and launch experiments. The user can also view and analyse the results of a previous execution (_Reports_). On the left side, the user can set the value of parameters of a Simion app, and, on the right side, the list of herd agents that have replied to the call is shown. This list is updated periodically, so some delay between updates can be expected.
 
-![Main window](https://goo.gl/photos/MUKkJvSFkRmmzuaU9)
+![Main window](http://imgur.com/7gGdYso)
 
 ## Monitor window
 
 In this window, the user can follow the progress, performance and the messages logged by the experiments being run.
 
-![Monitor window](https://goo.gl/photos/3BCU5HGw9RtsAgnj6)
+![Monitor window](http://imgur.com/gfTUgbL)
 
 ## Report viewer
 
 The user can easily analyse the results of an experiment, which are organised using the forks in the experiment.
 
-![Report viewer](https://goo.gl/photos/VBNu29eT5HDAf75Q7)
+![Report viewer](http://imgur.com/XhTcqEp)
 
 # Dependencies
 
