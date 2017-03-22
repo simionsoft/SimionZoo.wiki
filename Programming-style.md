@@ -2,20 +2,20 @@
 
 * Brackets go in a new line:
   This is ok:
-
-`    if(x>0)`
-    `{`
-      `x--;`
-    `}`
-    `else x++;`
-
+  
+    if(x>0)
+    {
+      x--;
+    }
+    else x++;
+  
   But this is not:
-
-`    if(x>0) {`
-    `for(int i=0; i<x; i++){`
-    `printf("%d",i);`
-    `}`
-    `}`
+  
+    if(x>0) {
+    for(int i=0; i<x; i++){
+    printf("%d",i);
+    }
+    }
 
 * Member variables are prefixed "m_", and pointers are appended "m_p" or "p" (depending whether they are a class member variable or not)
 * Class names start with a capital C and each word within the name is capitalized: CTimeLine, CGaussianNoise, ...
