@@ -3,17 +3,19 @@
 There is a bunch of configuration nodes in Badger that allow to represent as GUI object a parameter. They all inherit from ConfigNodeViewModel (if they can't have children) or NestedConfigNode (if they can). These two classes offer the common functionalities and virtual functions that need be implemented by subclasses.
 
 Most of these classes represent a parameter object in a Simion app. For example, in the source code of an app we might have something like this:
-
+    RLSimionApp::RLSimionApp(CConfigNode* pConfigNode)
+    {
+      pLogger= CHILD_OBJECT<CLogger>(pConfigNode, "Log", "The logger class");
+      pWorld = CHILD_OBJECT<CWorld>(pConfigNode, "World", "The simulation environment and its parameters");
+    }
     CLogger::CLogger(CConfigNode* pConfigNode)
     {
       m_bLogEvaluationEpisodes= BOOL_PARAM(pConfigNode,"Log-eval-episodes", "Log evaluation episodes?",true);
       m_bLogTrainingEpisodes= BOOL_PARAM(pConfigNode,"Log-training-episodes", "Log training episodes?",false);
       m_logFreq= DOUBLE_PARAM(pConfigNode,"Log-Freq","Log frequency. Simulation time in seconds.",0.25);
     }
-    
     CWorld::CWorld(CConfigNode* pConfigNode)
     {
-      ...
       m_numIntegrationSteps= INT_PARAM(pConfigNode,"Num-Integration-Steps","The number of ...",4);
       m_dt= DOUBLE_PARAM(pConfigNode,"Delta-T","The delta-time between simulation steps", 0.01);
     }
@@ -22,9 +24,16 @@ and, then, it will show up in Badger as:
 
 ![Parameters in Badger](http://i.imgur.com/i3GyAqn.png)
 
-# What are they?
+Note that the parameter names do not necessarily match the name of the variables holding those parameters in the source code. Instead, the user-friendly name is given in the source code (with the tooltip and the default value in case no value is assigned to this parameter).
+
+The hierarchy of objects in Badger will be:
+
+![Object hierarchy in Badger](http://i.imgur.com/0fnzViK.png)
+
+The hierarchy of objects in Badger mimics the hierarchy of parameterized classes in the Simion app. This hierarchy can be output to an XML file, from which the values given to each parameter will be read by the Simion app.
+
+# Forks
 
 Forks are the most helpful feature in Badger: they allow users to give several different values to a parameter. Then, Badger will do a parameter sweep, testing all the possible parameter combinations. A fork is a special node in the configuration node hierarchy.
 
 # Example
-
