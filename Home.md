@@ -3,7 +3,7 @@ This repository features a set of tools/applications designed to make experiment
 ## Main applications:
 - [[RLSimion|RLSimion]]: a C++ console application that does the actual Reinforcement Learning, taking an XML file as input and generating a log as output.
 - [[SimionSrcParser]]: a C# program that parses the C++ code of a Simion app (only RLSimion, so far) and exports editable parameters to /config/definitions.xml
-- [[Badger]]: a C# WPF GUI tool that allows to design the experiments to be run by RLSimion. Takes /config/definitions.xml and /config/apps/*.xml as input. The most important feature is that it allows the user to give several different values to each parameter ("fork" the parameter) and then spawn an experiment for each of the parameter value combinations. These experiments are grouped in batches that are sent over to remote machines, which return output files after the batch is finished
+- [[Badger]]: a C# WPF GUI tool that allows to design experiments and run them locally or in remote machines.
 - [[Herd agent]]: a C# Windows service that needs to be installed in those machines intended to work as slaves from Badger.
 
 ## Acknowledgements
