@@ -47,4 +47,16 @@ and two nodes would be inserted between the parent (_World_) and the parameter:
 
 ![Fork parameter hierarchy](http://i.imgur.com/xVqjZ9K.png)
 
-The first node (_ForkedNode_) represents a fork and can be given an alias (fork names cannot be repeated). The second (_ForkValue_) represents a branch within the fork
+The first node (_ForkedNode_) represents a fork and can be given an alias (fork names cannot be repeated). The second (_ForkValue_) represents a branch within the fork and the node we forked in the first place will be hanging from it.
+
+Now, we can add a second value to this fork (_add_ button), navigate to it (using the arrows in the Fork), and change its value to 6.
+
+![Add value to fork](http://i.imgur.com/q3ypXHM.png)
+
+The hierarchy in badger would be now:
+
+![Fork with two values - hierarchy](http://i.imgur.com/jz7G4Z5.png)
+
+When we launch the experiment, two different versions of the experiment will be run: one for each branch of the fork. If there were two different forks, the number of experiments would equal the number of combinations of the two forks, and so on.
+
+Inside a forked node there can also be more forks, and they will only show under the fork branch that contains them.
