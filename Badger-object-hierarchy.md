@@ -37,7 +37,7 @@ This hierarchy mimics the hierarchy of parameterized classes in the Simion app. 
 
 Forks are the most helpful feature in Badger: they allow users to give several different values to a parameter. Then, Badger will do a parameter sweep, testing all the possible parameter combinations. A fork is a special node in the configuration node hierarchy.
 
-# Example
+## Example
 
 Lets consider the previous example: what if we want to run the experiment with _Num-Integration-Steps_= 4 and 6? We would have to fork (right-click) this parameter:
 
