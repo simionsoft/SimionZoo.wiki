@@ -25,6 +25,8 @@ From this window, the user can design from scratch, load, save and launch experi
 
 ![Main window](http://i.imgur.com/7gGdYso.png)
 
+The objects in the experiment editing window are organized as described in [[Badger object hierarchy]].
+
 ## Monitor window
 
 In this window, the user can follow the progress, performance and the messages logged by the experiments being run.
