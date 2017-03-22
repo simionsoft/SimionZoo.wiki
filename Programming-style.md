@@ -8,7 +8,7 @@
       x--;
     }
     else x++;
-  
+
   But this is not:
 
     if(x>0) {
