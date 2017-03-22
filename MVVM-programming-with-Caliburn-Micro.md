@@ -48,10 +48,10 @@ The View is named _HerdAgentView _and contains the following:
       <Border Margin="0" BorderThickness="1">
           <StackPanel Orientation="Vertical" Width="230">
             <StackPanel Orientation="Horizontal" Height="20" VerticalAlignment="Top" HorizontalAlignment="Center">
-              <TextBlock IsEnabled="False" x:Name="**ipAddressString**" Width="80" FontSize="10" Margin="0,0,5,0" />
-              <TextBlock IsEnabled="False" x:Name="**version**" Foreground="Black" FontSize="8" Margin="0,0,5,0" Width="30"/>
-              <TextBlock IsEnabled="False" x:Name="**status**" Foreground="Black" FontSize="8" Margin="0,0,5,0" Width="30"/>
-              <TextBlock IsEnabled="False" x:Name="**numProcessors**" Foreground="Black" FontSize="8" Margin="0,0,5,0" Width="10"/>
+              <TextBlock IsEnabled="False" x:Name="ipAddressString" Width="80" FontSize="10" Margin="0,0,5,0" />
+              <TextBlock IsEnabled="False" x:Name="version" Foreground="Black" FontSize="8" Margin="0,0,5,0" Width="30"/>
+              <TextBlock IsEnabled="False" x:Name="status" Foreground="Black" FontSize="8" Margin="0,0,5,0" Width="30"/>
+              <TextBlock IsEnabled="False" x:Name="numProcessors" Foreground="Black" FontSize="8" Margin="0,0,5,0" Width="10"/>
             </StackPanel>
           </StackPanel>
       </Border>
