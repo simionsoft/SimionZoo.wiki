@@ -3,6 +3,7 @@
 There is a bunch of configuration nodes in Badger that allow to represent as GUI object a parameter. They all inherit from ConfigNodeViewModel (if they can't have children) or NestedConfigNode (if they can). These two classes offer the common functionalities and virtual functions that need be implemented by subclasses.
 
 Most of these classes represent a parameter object in a Simion app. For example, in the source code of an app we might have something like this:
+
     RLSimionApp::RLSimionApp(CConfigNode* pConfigNode)
     {
       pLogger= CHILD_OBJECT<CLogger>(pConfigNode, "Log", "The logger class");
@@ -30,10 +31,20 @@ The hierarchy of objects in Badger will be:
 
 ![Object hierarchy in Badger](http://i.imgur.com/0fnzViK.png)
 
-The hierarchy of objects in Badger mimics the hierarchy of parameterized classes in the Simion app. This hierarchy can be output to an XML file, from which the values given to each parameter will be read by the Simion app.
+This hierarchy mimics the hierarchy of parameterized classes in the Simion app. Being organized in this manner, one can be output all the parameters to an XML file in a hierarchical structure. The Simion app will take the value for each parameter from this XML file.
 
 # Forks
 
 Forks are the most helpful feature in Badger: they allow users to give several different values to a parameter. Then, Badger will do a parameter sweep, testing all the possible parameter combinations. A fork is a special node in the configuration node hierarchy.
 
 # Example
+
+Lets consider the previous example: what if we want to run the experiment with _Num-Integration-Steps_= 4 and 6? We would have to fork (right-click) this parameter:
+
+![Fork parameter](http://i.imgur.com/L0EWzmT.png)
+
+and two nodes would be inserted between the parent (_World_) and the parameter:
+
+![Fork parameter hierarchy](http://i.imgur.com/xVqjZ9K.png)
+
+The first node (_ForkedNode_) represents a fork and can be given an alias (fork names cannot be repeated). The second (_ForkValue_) represents a branch within the fork
