@@ -39,7 +39,7 @@ This information is stored in the ViewModel (HerdAgentViewModel):
 
 Notice that we use another convention to distinguish private variables (_m__ prefix) from the property (no prefix) which exposes the value.
 
-The View is named _HerdAgentView _and contains the following:
+The View is named _HerdAgentView_ and contains the following:
 
     <UserControl x:Class="Badger.Views.HerdAgentView" ...>
       <UserControl.Resources>
