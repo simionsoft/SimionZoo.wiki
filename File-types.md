@@ -21,33 +21,33 @@ In this file, all the configuration objects of a single experiment are saved as 
 
 In this file, all the experiments opened in the editor are saved in a single file. Each experiment has embedded its fork in the hierarchy:
 
-   <BADGER-PROJECT FileVersion="1.0.0.0">
-     <EXPERIMENT Name="example1">
-       <RLSimion FileVersion="1.0.0.0">
-         <RLSimion>
-           <Log>
-             <Log-Freq>0.25</Log-Freq>
-             <Log-eval-episodes>true</Log-eval-episodes>
-             <Log-training-episodes>false</Log-training-episodes>
-           </Log>
-           ...
-           <FORKED-NODE Name="Time-Frequency" Alias="Time-Frequency">
-             <FORK-VALUE Name="Value-0">
-               <Time-Frequency>0.5</Time-Frequency>
-             </FORK-VALUE>
-             <FORK-VALUE Name="Value-1">
-               <Time-Frequency>1</Time-Frequency>
-             </FORK-VALUE>
-             <FORK-VALUE Name="Value-2">
-               <Time-Frequency>5</Time-Frequency>
-             </FORK-VALUE>
-           </FORKED-NODE>
-           ...
-      </EXPERIMENT>
+    <BADGER-PROJECT FileVersion="1.0.0.0">
       <EXPERIMENT Name="example1">
-      ...
-      </EXPERIMENT>
-    </BADGER-PROJECT>
+        <RLSimion FileVersion="1.0.0.0">
+          <RLSimion>
+            <Log>
+              <Log-Freq>0.25</Log-Freq>
+              <Log-eval-episodes>true</Log-eval-episodes>
+              <Log-training-episodes>false</Log-training-episodes>
+            </Log>
+            ...
+            <FORKED-NODE Name="Time-Frequency" Alias="Time-Frequency">
+              <FORK-VALUE Name="Value-0">
+                <Time-Frequency>0.5</Time-Frequency>
+              </FORK-VALUE>
+              <FORK-VALUE Name="Value-1">
+                <Time-Frequency>1</Time-Frequency>
+              </FORK-VALUE>
+              <FORK-VALUE Name="Value-2">
+                <Time-Frequency>5</Time-Frequency>
+              </FORK-VALUE>
+            </FORKED-NODE>
+            ...
+       </EXPERIMENT>
+       <EXPERIMENT Name="example1">
+       ...
+       </EXPERIMENT>
+     </BADGER-PROJECT>
 
 # Experiment batch (.simion.batch)
 
