@@ -10,7 +10,7 @@ Quoting the guys from Epic Games:
 
 > Brace wars are foul
 
-We think readability and a coherent style is the only thing that matters when it comes to adopting a certaing programming style. So, please, unless you are suggesting something that would be an objective enhancement to the code, adhere to our basic [[programming rules|Programming rules]].
+Please adhere to our basic [[programming rules|Programming rules]].
 
 ## Acknowledgements
 The code features contributions from Unai Tercero (Badger and Herd Agent). The rest of the code has been written and is maintained by Borja Fernández-Gauna, so any question related to it can be directed to my email address: borja.fernandez'at'ehu.eus.
