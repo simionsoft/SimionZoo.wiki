@@ -51,7 +51,9 @@ In this file, all the experiments opened in the editor are saved in a single fil
 
 # Experiment batch (.simion.batch)
 
-When a set of experiments and all their variants (forks) is run, the list of experimental units (experiments without forks) from each experiment is saved after the hierarchy of forks and fork-values. Inside each experiment of the batch, first the hierarchy of forks and values is saved, and then, the set of experimental units inside the experiment, each with the value for each fork that was taken for that experimental unit:
+When a set of experiments and all their variants (forks) is run, an experiment batch is created with references to simion experiments.
+
+Inside each experiment of the batch, the hierarchy of forks and values is saved first, and then, the set of experimental units inside the experiment. These experimental units are references pointing to a simion project inside the same folder of the batch. Beneath each experimental unit, we can find the value for each fork that was taken for that experimental unit:
 
     <EXPERIMENT-BATCH>
       <EXPERIMENT Name="uv-cacla-pid">
