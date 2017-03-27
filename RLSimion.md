@@ -1,11 +1,19 @@
-# Executable arguments
+# Basic algorithm
 
-`RLSimion.exe inputfile.simion.exp [-pipe=pipename] [-printIOfiles]`
-The pipename should be given if we want to redirect the output to a named pipe (i.e. when launched remotely via a HerdAgent). The flag -printIOfiles prints in the standard output the inputs/outputs of a given experiment without actually running the experiment.
+Reinforcement Learning (RL) agents learn from interaction with the environment (world), following this basic algorithm
+
+    foreach(episode)
+      reset world
+      foreach(step)
+        s= world.state()
+        a= agent.selectAction()
+        r= world.executeAction(a)
+        s_p= world.state()
+        agent.update(s,a,s_p,r)
 
 # Experiment definition
 
-An experiment consists of a series of episodes (epochs), which may be used for training or evaluation. First, the number of training episodes is given (may be 0 if we only want to evaluate a controller), then how often evaluations will be done (after how many training episodes), and finally, how many episodes will be used for evaluation. Certain worlds may require more complex evaluations: for example, when evaluating a wind-turbine controller we may want to measure performance with different wind speeds. These worlds need to call
+An experiment consists of a series of episodes, which may be used for training or evaluation. Usually, agents for a number of episodes and then the policy learned so far is evaluated (no learning occurs during evaluation). Once the number of training episodes is set (may be 0 if we only want to evaluate an agent/controller), it must be decided how often evaluations will be done (after how many training episodes), and finally, how many episodes will be used for evaluation. Certain worlds may require more complex evaluations: for example, when evaluating a wind-turbine controller we may want to measure performance with different wind speeds. In such cases, the following method must be called from the constructor of the world to override the default number of episodes per evaluation (1):
 
     CSimionApp::get()->pEpisode->setNumEpisodesPerEvaluation(nEpisodesPerEvaluation)
 
@@ -38,3 +46,8 @@ Parameters that are to be set from GUI application (Badger) are embbeded within 
 * MULTI_VALUE_FACTORY
 * MULTI_VALUE_SIMPLE_PARAM
 * CHOICE
+
+# Executable arguments
+
+`RLSimion.exe inputfile.simion.exp [-pipe=pipename] [-printIOfiles]`
+The pipename should be given if we want to redirect the output to a named pipe (i.e. when launched remotely via a HerdAgent). The flag -printIOfiles prints in the standard output the inputs/outputs of a given experiment without actually running the experiment.
