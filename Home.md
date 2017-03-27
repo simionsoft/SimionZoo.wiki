@@ -7,8 +7,9 @@ This repository features a set of tools/applications designed to make experiment
 - [[Badger]]: a C# WPF GUI tool that allows to design experiments and run them locally or in remote machines.
 - [[Herd agent]]: a C# Windows service that needs to be installed in those machines intended to work as slaves from Badger.
 
-## Programming style:
-Please adhere to our basic [[programming rules|Programming rules]].
+The folder structure is described [[here|Folder structure]]
+
+The basic programming rules are given [[programming rules|Programming rules]].
 
 ## Acknowledgements
 The code features contributions from Unai Tercero (Badger and Herd Agent). The rest of the code has been written and is maintained by Borja Fernández-Gauna from the University of the Basque Country (UPV/EHU), so any question related to it can be directed to my email address: borja.fernandez'at'ehu.eus.
