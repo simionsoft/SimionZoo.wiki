@@ -22,4 +22,4 @@ Then, if the number of results is limited (_Limit to_), tracks are sorted accord
 
 Below, the class diagram of the main classes involved in generating the reports.
 
-[LogQuery-related classes](http://i.imgur.com/TyH687k.png) 
+![LogQuery-related classes](http://i.imgur.com/TyH687k.png) 
