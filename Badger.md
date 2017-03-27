@@ -32,13 +32,13 @@ The objects in the experiment editing window are organized as described in [[Bad
 
 ## Monitor window
 
-In this window, the user can follow the progress, performance and the messages logged by the experiments being run.
+In this window, the user can follow the progress, performance and the messages logged by the experiments being run. This window is documented [[here|Badger.ExperimentMonitor]].
 
 ![Monitor window](http://i.imgur.com/gfTUgbL.png)
 
 ## Report viewer
 
-The user can easily analyse the results of an experiment, which are organised using the forks in the experiment.
+The user can easily analyse the results of an experiment, which are organised using the forks in the experiment. Further documentation can be found [[here|Badger.ReportViewer]].
 
 ![Report viewer](http://i.imgur.com/XhTcqEp.png)
 
