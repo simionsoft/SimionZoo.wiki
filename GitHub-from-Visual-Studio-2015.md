@@ -46,3 +46,6 @@ Note: commit changes often, since we will only be able to go back to committed c
 
 ## Sync local and remote repositories
 
+Whenever we want to upload our changes to the server and download remote changes (remote changes should be in a different branch most of the time so they shouldn't interfere with our work) we sync repositories:
+
+[Sync changes](http://i.imgur.com/5ODHYO5.png)
