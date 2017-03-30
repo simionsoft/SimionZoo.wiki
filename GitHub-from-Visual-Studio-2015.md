@@ -36,7 +36,13 @@ To create our own branch in _Visual Studio_:
 
 ![Create branch](http://i.imgur.com/4A8vCVZ.png)
 
-## Making changes
+### Publish your branch
+
+If we want others to see your work or let others test what you are doing, publish your branch (right-click->publish branch). From now on, your branch will be visible in GitHub.com:
+
+![Publish your branch](http://i.imgur.com/Wc0WK2h.png)
+
+### Making changes
 
 After creating our own branch, we start making changes to the code. Then, after some time, we will want to commit our changes. We commit our changes ("_Commit All_")against the local repository providing a description of what we have done:
 
@@ -44,8 +50,54 @@ After creating our own branch, we start making changes to the code. Then, after 
 
 Note: commit changes often, since we will only be able to go back to committed code. Uncommitted code won't be available anymore.
 
-## Sync local and remote repositories
+### Sync local and remote repositories
 
 Whenever we want to upload our changes to the server and download remote changes (remote changes should be in a different branch most of the time so they shouldn't interfere with our work) we sync repositories:
 
 ![Sync changes](http://i.imgur.com/5ODHYO5.png)
+
+_Note: we can't have uncommitted changes before syncing. We can either commit them or undo them._
+
+### Jumping from one branch to another
+
+We can checkout the current state of any branch just by double-clicking it:
+
+![Jumping from one branch to another](http://i.imgur.com/vymo818.png)
+
+_Note: we can't have uncommitted changes before checking out another branch. We can either commit them or undo them._
+
+### Merge branches
+
+When we finish the feature we were working on it (for example: add a _save_ button), we merge the changes committed to our branch to the parent branch (_develop_). Just double-click on _develop_ and merge from your branch:
+
+![Merge branch](http://i.imgur.com/N2b3QK9.png)
+![Merge branch 2](http://i.imgur.com/ORgjyrx.png)
+
+### Merge conflicts
+
+Whenever we synchronize or merge from our branch, we might have conflicts. Most of the times, conflict arise when we have committed a change to a file, and this file has been modified on the parent branch _after_ we created our branch off the main one. We'll get a message like this:
+
+![Conflicts](http://i.imgur.com/LUFJpKh.png)
+
+We have to resolve them. Click on _Conflicts_:
+
+![Resolving conflicts](http://i.imgur.com/Xd5MKJt.png)
+
+One by one we have to resolve all the conflicts. We basically have three options: take the remote copy, the local copy, or merge both:
+
+![Resolving conflicted versions](http://i.imgur.com/0Jodfqj.png)
+
+If we are dealing with text files (code source files), we will usually want to merge both copies to make sure we don't undo something done by others our ourselves:
+
+![Merging conflicted versions](http://i.imgur.com/FC3cUEd.png)
+
+In the new window, the differences between both versions will be highlighted and we will have to choose which part from each file to keep (checking them). After we are done merging both, we click on _Accept merge_ on the upper left corner.
+
+Once we resolve all the conflicts
+
+![No more conflicts](http://i.imgur.com/rIBfHBQ.png)
+
+, we have to commit those changes we just did to merge both versions:
+
+![Committing changes made to merge](http://i.imgur.com/J2k7WWO.png)
+
