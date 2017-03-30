@@ -11,5 +11,7 @@ The folder structure is described [[here|Folder structure]]
 
 The basic programming rules are given [[programming rules|Programming rules]].
 
+A mini-tutorial on how to use GitHub from Visual Studio 2015 [[here|GitHub from Visual Studio 2015]]
+
 ## Acknowledgements
 The code features contributions from Unai Tercero (Badger and Herd Agent). The rest of the code has been written and is maintained by Borja Fernández-Gauna from the University of the Basque Country (UPV/EHU), so any question related to it can be directed to my email address: borja.fernandez'at'ehu.eus.
