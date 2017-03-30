@@ -12,17 +12,17 @@ More info on how to use branches can be found [[here|https://www.atlassian.com/g
 
 Connections to repositories and code versioning is done in the _Team Explorer_ tab. Use the arrows in upper left corner to navigate the different views: _Changes_, _Sync_, ...
 
-[Team explorer](http://i.imgur.com/5ODHYO5.png)
+![Team explorer](http://i.imgur.com/5ODHYO5.png)
 
 ## Clone the repository
 
 First, we need to download a copy of the remote repository. This copy will have a reference to the remote server so that both repositories can be synchronized later. We can clone the repository from github.com using a web client:
 
-[Clone from a web client](http://i.imgur.com/rOcty0P.png)
+![Clone from a web client](http://i.imgur.com/rOcty0P.png)
 
 or using _Visual Studio\Team Explorer_:
 
-[Clone from Visual Studio](http://i.imgur.com/wTKMELN.png)
+![Clone from Visual Studio](http://i.imgur.com/wTKMELN.png)
 
 After cloning it, we can open the solution file (.sln) and browse the source code.
 
@@ -34,13 +34,13 @@ A branch is an isolated version of the copy where we can program without interfe
 
 To create our own branch in _Visual Studio_:
 
-[Create branch](http://i.imgur.com/4A8vCVZ.png)
+![Create branch](http://i.imgur.com/4A8vCVZ.png)
 
 ## Making changes
 
 After creating our own branch, we start making changes to the code. Then, after some time, we will want to commit our changes. We commit our changes ("_Commit All_")against the local repository providing a description of what we have done:
 
-[Commit changes](http://i.imgur.com/WwtAziX.png)
+![Commit changes](http://i.imgur.com/WwtAziX.png)
 
 Note: commit changes often, since we will only be able to go back to committed code. Uncommitted code won't be available anymore.
 
@@ -48,4 +48,4 @@ Note: commit changes often, since we will only be able to go back to committed c
 
 Whenever we want to upload our changes to the server and download remote changes (remote changes should be in a different branch most of the time so they shouldn't interfere with our work) we sync repositories:
 
-[Sync changes](http://i.imgur.com/5ODHYO5.png)
+![Sync changes](http://i.imgur.com/5ODHYO5.png)
