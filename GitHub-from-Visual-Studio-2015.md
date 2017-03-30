@@ -1,16 +1,24 @@
-# Branch-based workflow
+# Branch-based workflow with GitHub
+
+## Projects
 
 Each collaborator will work on a project, which will have issues (they may be bugs or features to be added) and notes (which are more generic descriptions of a feature). These tasks need to be done before the project is finished and they will be moved in the project from "_TODO_" to "_In progress_", then to "_Testing_", then to "_Finished_". Going from "_Testing_" to "_In progress_" is, of course, an option. Issues may be assigned to a certain collaborator or the may be marked as _help-wanted_.
+
+## Issues
+
 These issues will be named using the following convention: first the name of the application the issue belongs to, a colon, and then, a short description. For example: "_Badger: add a button in the report viewer to save all the reports_". Inside the issue, a description will be added. Before starting on an issue, the collaborator will assign (if it has not already been assigned by the project owner) it to himself, letting the rest of collaborators know who is working on what.
+
+## Branches
+
 Each task (issue/feature) will be done in branch off the "_develop_" branch. The name of the branch may be a very short description of its goal (i.e, "_badger-add-save-button_") if more than one person is going to work on it, or include the assignee's name before the description (i.e, "_dan-simmons-badger-add-save-button_").
 When a feature is finished (after testing the feature itself and making sure all the projects within the solution compile), then the feature's branch is merged with the "_develop_" branch (Team explorer->select develop branch->merge from->{my branch}).
 More info on how to use branches can be found [[here|https://www.atlassian.com/git/tutorials/comparing-workflows]].
 
-# Basic steps
+# Basic workflow
 
 ## Visual Studio - Team Explorer
 
-Connections to repositories and code versioning is done in the _Team Explorer_ tab. Use the arrows in upper left corner to navigate the different views: _Changes_, _Sync_, ...
+Connections to repositories and code versioning is done in the _Team Explorer_ tab (_View/Team Explorer_). Use the arrows in upper left corner to navigate the different views: _Changes_, _Sync_, ...
 
 ![Team explorer](http://i.imgur.com/5ODHYO5.png)
 
@@ -75,7 +83,7 @@ When we finish the feature we were working on it (for example: add a _save_ butt
 
 ### Merge conflicts
 
-Whenever we synchronize or merge from our branch, we might have conflicts. Most of the times, conflict arise when we have committed a change to a file, and this file has been modified on the parent branch _after_ we created our branch off the main one. We'll get a message like this:
+Whenever we synchronize or merge from our branch, we might have conflicts. Most of the times, conflicts arise when we have committed a change to a file, and this file has been modified on the parent branch _after_ we created our branch off the main one. We'll get a message like this:
 
 ![Conflicts](http://i.imgur.com/LUFJpKh.png)
 
