@@ -6,7 +6,11 @@ This C# app has the following main goals:
   * Remote execution of each combination of parameter values
   * Analysis of the results
 
-The app should be as independent from the source code as possible but there is a compromise between being generic and being able to validation of the data without overcomplicating the syntax of the input file. So far, validation done by Badger is minimal: check numerical parameters are actually numbers, etc...
+The app should be as independent from the source code as possible but there is a compromise between being generic and being able to validate the configuration data without overcomplicating the syntax of the input file. So far, validation done by Badger is minimal: check numerical parameters are actually numbers, state/aciton variables exist in the selected world, etc...
+
+# File formats
+
+The different file types that can be saved/loaded from Badger and their formats can be found [[here|File types]].
 
 # Input files
 
