@@ -7,3 +7,4 @@
 # Tests
 
 * If a file needs to be loaded to run the test, set the working directory to _$(SolutionDir)/experiments_ and use relative paths
+* Remember to set the appropriate test platform for the current configuration in: _Test\Test Settings\Default Processor Architecture_
