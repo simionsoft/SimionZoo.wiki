@@ -12,13 +12,13 @@ The agent listens to port _CJobDispatcher.m_discoveryPortHerd_ and, when a _CJob
 
 A job consists of a list of input files (to avoid sending over the same file more than once), a list of output files that are to be returned to the client after execution, and a list of tasks (commands).
 
-`public class CJob`
-`{`
-  `public string name;`
-  `public List<CTask> tasks;`
-  `public List<string> inputFiles;`
-  `public List<string> outputFiles;`
-`}`
+`public class CJob`  
+`{`  
+  `public string name;`  
+  `public List<CTask> tasks;`  
+  `public List<string> inputFiles;`  
+  `public List<string> outputFiles;`  
+`}`  
 
 Each of the tasks will be run on a separate process.
 
