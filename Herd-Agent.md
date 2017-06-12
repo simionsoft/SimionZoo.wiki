@@ -24,8 +24,10 @@ A job consists of a list of input files (to avoid sending over the same file mor
   `public List<CTask> tasks;`  
   `public List<string> inputFiles;`  
   `public List<string> outputFiles;`  
+  `public Dictionary<string, string> renameRules;`  
 `}`  
 
+Each job has a name, a list of input files (which are sent with the job request), and a list of output files which are expected to be output by the tasks and returned to the client. If an input file should be copied to a different location in the herd agent's folder structure, rename rules can be added to _renameRules_, where the key is the path to the input file to be renamed, and the value is the name to be given in the host machine (herd agent).
 Each of the tasks is run on a separate process.
 
 `public class CTask`  
