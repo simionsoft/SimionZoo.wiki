@@ -31,28 +31,28 @@ On the other hand, if we use 2 episodes per evaluation, the number of episodes w
 
 Parameters that are to be set from GUI application (Badger) are embbeded within the source code. They get their value from an XML node (CConfigNode) on construction, and they are defined using of the following classes in `parameters.h`:. 
 
-* DOUBLE_PARAM : real number. For example:
-  `m_startOffset = DOUBLE_PARAM(pConfigNode, "Start-Offset", "Normalized time from which the schedule will begin [0...1]", 0.0);`
-  The first parameter is the configuration node passed to the constructor (a node in the xml hierarchy), the second is the name given to the parameter (the one shown in Badger), the third is an explanation of the parameter to be shown as a tooltip, and the last one is the default value (the one given if this parameter is not present in the configuration file).
+* DOUBLE_PARAM : real number. For example:  
+  `m_startOffset = DOUBLE_PARAM(pConfigNode, "Start-Offset", "Normalized time from which the schedule will begin [0...1]", 0.0);`  
+  The first parameter is the configuration node passed to the constructor (a node in the xml hierarchy), the second is the name given to the parameter (the one shown in Badger), the third is an explanation of the parameter to be shown as a tooltip, and the last one is the default value (the one given if this parameter is not present in the configuration file).  
 * INT_PARAM : integer number.
 * BOOL_PARAM : boolean value.
 * STRING_PARAM : a string.
 * DIR_PATH_PARAM : a directory.
 * FILE_PATH_PARAM : a file.
-* ENUM_PARAM : a value from an enumerated type. The enumerated types (i.e, Interpolation) are declared in `parameters.h`, and then the variable of the enumerated type is declared in whichever class instantiates it using the template:
+* ENUM_PARAM : a value from an enumerated type. The enumerated types (i.e, Interpolation) are declared in `parameters.h`, and then the variable of the enumerated type is declared in whichever class instantiates it using the template:  
   `m_interpolation = ENUM_PARAM<Interpolation>(pConfigNode, "Interpolation", "Interpolation type", interpolation::linear);
 	`
-* STATE_VARIABLE : a reference to a state variable. Using it instead of a string allows us to validate the variable names in Badger.
+* STATE_VARIABLE : a reference to a state variable. Using it instead of a string allows us to validate the variable names in Badger.  
   `m_hVariable = STATE_VARIABLE(pConfigNode,"Variable", "The state variable");`
 * ACTION_VARIABLE : a reference to an action variable.
-* CHILD_OBJECT : an instance of any class that can be created using a regular constructor with only one argument of type CConfigNode:
+* CHILD_OBJECT : an instance of any class that can be created using a regular constructor with only one argument of type CConfigNode:  
   `m_pVFunction = CHILD_OBJECT<CLinearStateVFA>(pConfigNode, "VFunction", "The Value-function");`
-* CHILD_OBJECT_FACTORY : an instance of a class that inherits from a base class implementing a getInstance() function of the form:
+* CHILD_OBJECT_FACTORY : an instance of a class that inherits from a base class implementing a getInstance() function of the form:  
   `static std::shared_ptr<T> getInstance(CConfigNode* pConfigNode);`
-  These objects are instantiated:
+  These objects are instantiated:  
   `m_pAlphaV = CHILD_OBJECT_FACTORY <CNumericValue>(pConfigNode, "Alpha-v", "Learning gain used by the critic");`
 * MULTI_VALUE / MULTI_VALUE_FACTORY / MULTI_VALUE_SIMPLE_PARAM : These three types of parameters allow us to instantiate a set of objects of a given class.
-* CHOICE : this is a utility object type that is meant to simplify the parsing of the getInstance() function required to use ..._FACTORY objects. For a proper parsing, it has to have the form:
+* CHOICE : this is a utility object type that is meant to simplify the parsing of the getInstance() function required to use ..._FACTORY objects. For a proper parsing, it has to have the form:  
   `std::shared_ptr<CController> CController::getInstance(CConfigNode* pConfigNode)`
   `{`
 	  `return CHOICE<CController>(pConfigNode, "Controller", "The specific controller to be used",`
@@ -65,15 +65,15 @@ Parameters that are to be set from GUI application (Badger) are embbeded within 
 		  `{"Extended-Vidal",CHOICE_ELEMENT_NEW<CExtendedWindTurbineVidalController>},`
 		  `{"Extended-Boukhezzar",CHOICE_ELEMENT_NEW<CExtendedWindTurbineBoukhezzarController>}`
 	  `});`
-  `}`
+  `}`  
 
 # Statistics
 
-We can tell the logger to save the value of a given variable (it will be saved each timestep) using:
+We can tell the logger to save the value of a given variable (it will be saved each timestep) using:  
   `template <typename T> void CLogger::addVarToStats<T>(const char* key, const char* subkey, T& variable);`
 
-For example:
-  `CSimionApp::get()->pLogger->addVarToStats<double>("TD-error", "TD-error", m_td);`
+For example:  
+  `CSimionApp::get()->pLogger->addVarToStats<double>("TD-error", "TD-error", m_td);`  
 
 # Executable arguments
 
