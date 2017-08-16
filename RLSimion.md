@@ -75,6 +75,8 @@ We can tell the logger to save the value of a given variable (it will be saved e
 For example:  
   `CSimionApp::get()->pLogger->addVarToStats<double>("TD-error", "TD-error", m_td);`  
 
+Of course, we are passing references to variables, so they need to be alive all the experiment (no local variables).
+
 # Executable arguments
 
 `RLSimion.exe inputfile.simion.exp [-pipe=pipename] [-printIOfiles]`
