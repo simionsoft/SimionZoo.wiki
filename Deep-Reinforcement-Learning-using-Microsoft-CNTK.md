@@ -5,8 +5,6 @@
 
 # Architecture design
 
-## NNGui
-
 ### Dataformat
 
 ### C++ library
