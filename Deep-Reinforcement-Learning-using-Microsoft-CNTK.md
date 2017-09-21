@@ -2,6 +2,11 @@
 # Introduction to CNTK
 
 ## Internal Structure
+The `C++ API` of `CNTK` is documented inside the `CNTKLibrary.h` [header](https://github.com/Microsoft/CNTK/blob/release/2.2/Source/CNTKv2LibraryDll/API/CNTKLibrary.h).
+
+The basic idea of `CNTK` is, that every operation is stored inside a `FunctionPtr` object. These functions can have multiple inputs (of the type `FunctionPtr` as well) and can give multiple outputs, too. Furthermore, `CNTK` introduces the class `Variable` which inherits the `Function` class. It is used to represent input and output data inside the graph of the `CNTK` model. The `FunctionPtr` pointers have a list of variables (`Arguments()`), containing all `Variables` which are required to evaluate this function.
+
+During the creation of a `FunctionPtr` the input `FunctionPtrs` have to be submitted as an argument of the constructor. 
 
 # Architecture design
 The neural networks consist of different settings: the general structure/architecture, the hyperparameters of specific layers and the optimizer to train the network. To set this things, the usage of `API`s (e.g. in python) of special deep learning frameworks is often needed. To ease the creation of deep RL experiments in `RLSimion` the [NNCreator](https://github.com/FlashTek/neural-network-gui) project has been integrated into `Badger` and the `RLSimion-Lib`.
@@ -19,15 +24,17 @@ This class defines the optimizer (`OptimizerSetting`), the `Inputs, the `Output`
 It is also possible to create non-sequential models like residual networks inside of this `Chain` design by linking and merging different chains inside a new `Chain`.
 
   
-At the moment you can use the`Links` shown below. As most of the names are self explanatory there is no further documentation about these available. All of them derive from the `LinkBase` class. This class provides a `Collection<ParameterBase>` called `Parameters` in which all parameters of each `Link` are stored. 
+At the moment you can use the`Links` shown below. As most of the names are self explanatory there is no further documentation about these available. All of them derive from the `LinkBase` class.
 
 
 ![UML](https://i.imgur.com/lT2vRvr.png) 
 
+The `BaseLink`class provides a `Collection<ParameterBase>` called `Parameters` in which all parameters of each `Link` are stored. Each parameter has a `Name` (which should be unique inside the collection of each `Link`) and a `Value` of the generic type `T`. At the moment the following parameter types are available and required by the links.
 
-<img align="left" src="https://i.imgur.com/DRjjiFH.png">
-These parameters 
+![UML](https://i.imgur.com/LMIQSCL.png)
 
+
+---
 
 In total you arrive at [this UML diagram](https://i.imgur.com/cr5eerC.png).
 
