@@ -41,3 +41,15 @@ In total you arrive at [this UML diagram](https://i.imgur.com/cr5eerC.png).
 ### C++ library
 
 # Application within RLSimion
+
+To use `CNTK`'s neural networks in algorithms inside of `RLSimion` one has to use the parameter type `NEURAL_NETWORK_PROBLEM_DESCRIPTION`. This acts as the interface between the experiment's settings file and the `C++` code inside `RLSimion`. The actual creation of the network is not performed immediatley after loading the settings, but is delayed until the network is used for the first time. You can access the network's `CNetwork` object by calling `getNetwork()`, which will create the neccessary `CNTK` tensors if this has not been done beforehand. 
+
+# Implemented Deep Reinforcement Algorithms
+At the moment there are some algorithms for discrete and for continous problems integrated. The algorithms for discrete actions also have support for different policies (`epsilon-greedy`, `softmax`, ...).
+
+* Discrete:
+    * DQN
+    * Asynchronous one-step Q-Learning (with only one thread at the moment)
+
+* Continous:
+    * DDPG
