@@ -18,6 +18,6 @@ The code features contributions from:
 - Unai Tercero (Badger and Herd Agent)
 - Asier Rodríguez (Bullet worlds)
 - Alejandro Guerra (Badger and Herd Agent)
-- Roland Zimmermann (OffPAC, INAC, ... and all about CNTK and Deep RL)  
+- Roland Zimmermann (Badger, OffPAC, INAC, Tile Coding, ... and all about CNTK and Deep RL)  
 
 Except a few fixes by others (check the commmits), the rest of the code has been written and is maintained by Borja Fernández-Gauna from the University of the Basque Country (UPV/EHU), so any question related to it can be directed to my email address: borja.fernandez'at'ehu.eus.
