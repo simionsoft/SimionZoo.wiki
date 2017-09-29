@@ -51,5 +51,5 @@ At the moment there are some algorithms for discrete and for continous problems 
     * DQN
     * Asynchronous one-step Q-Learning (with only one thread at the moment)
 
-* Continous:
+* Continuous:
     * DDPG
