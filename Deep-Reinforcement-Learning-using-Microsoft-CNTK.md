@@ -39,6 +39,9 @@ The `BaseLink`class provides a `Collection<ParameterBase>` called `Parameters` i
 In total you arrive at [this UML diagram](https://i.imgur.com/cr5eerC.png).
 
 ### C++ library
+This part of the code will load the settings from the previously described data format, create a representation of the model/graph and will translate this into a `CNTK` graph. The loading of the settings follows the same general idea according to which all settings are loaded inside of `RLSimion`.
+
+After the settings have been loaded and the graph consisting of custom object has been created, the `CNTK` graph will be created traversing the model. The required functions for this are stored inside the `CNTKWrapper.h/CNTKWrapper.cpp` file. This allows one to later add support for different frameworks, too, just by abstracting the code inside of this file to new frameworks.
 
 # Application within RLSimion
 
