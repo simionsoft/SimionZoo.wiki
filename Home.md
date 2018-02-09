@@ -11,7 +11,7 @@ The folder structure is described [[here|Folder structure]]
 
 The basic programming rules are given [[programming rules|Programming rules]].
 
-[[Here| Visual Studio 2015 stuff]] you can find how to set directories in new projects and some Visual Studio 2015-related stuff. A mini-tutorial on how to use GitHub from Visual Studio 2015 [[here|GitHub from Visual Studio 2015]].
+[[Here| Visual Studio 2015 stuff]] you can find how to set directories in new projects and some Visual Studio 2015/2017-related stuff. A mini-tutorial on how to use GitHub from Visual Studio 2015/2017 [[here|GitHub from Visual Studio 2015]].
 
 ## Acknowledgements
 The code features contributions from:
@@ -20,4 +20,4 @@ The code features contributions from:
 - Alejandro Guerra (Badger and Herd Agent)
 - Roland Zimmermann (Badger, OffPAC, INAC, Tile Coding, ... and all about CNTK and Deep RL)  
 
-Except a few fixes by others (check the commmits), the rest of the code has been written and is maintained by Borja Fernández-Gauna from the University of the Basque Country (UPV/EHU), so any question related to it can be directed to my email address: borja.fernandez'at'ehu.eus.
+Except a few fixes by others (check the commmits), the rest of the code has been written and is maintained by Borja Fernández-Gauna from the Group of Computational Intelligence at the University of the Basque Country (UPV/EHU), so any questions/suggestions can be directed to my email address: borja.fernandez'at'ehu.eus.
