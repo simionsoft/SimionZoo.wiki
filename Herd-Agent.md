@@ -1,20 +1,18 @@
 <img src="https://i.imgur.com/4fKGpc2.png" width="128">
 
-# Herd Agent Windows service
-
 This tool is a Windows service that executes jobs sent from a client (ie, Badger) and, once the job is finished, returns the results to the client.
 
-## Host / Client design
+# Host / Client design
 
 All the networking functionality is implemented in the _Herd_ project. The classes that used by the client of the service (Shepherd) and the host service (HerdAgent) inherit both from CJobDispatcher, which implements methods to send jobs and receive the results back asynchronously. Most of the messages used in the protocol are based on XML.
 
-## Agent discovery
+# Agent discovery
 
 When a client wants to find out which agents can be used to run whatever jobs it wants to send, it sends a broadcast message via UDP (no broadcast can be done using TCP), and agents answer to the client sending information about their availability and some properties of the host machine: number of processors, available RAM memory, version of the service, etc... For simplicity, the agents can only receive as many tasks as the processor count -1. Once they all end, results are sent to the client and the agent will report that it is again available.
 
 The agent listens to port _CJobDispatcher.m_discoveryPortHerd_ and, when a _CJobDispatcher.m_discoveryMessage_ message is received, the information of the local machine is gathered and sent to the client in _HerdAgent.DiscoveryCallback()_.
 
-## Sending jobs to an agent
+# Sending jobs to an agent
 
 Once a client has a list of agents (which may be available or busy), it can send jobs to whichever agents it wants to use. The jobs are transmitted using an XML-based format via TCP using port _CJobDipatcher.m_comPortHerd_. When a job request is received, the agent handles it in _HerdAgent.CommunicationCallback()_
 
