@@ -1,3 +1,5 @@
+<img src="https://i.imgur.com/4fKGpc2.png" width="128">
+
 # Herd Agent Windows service
 
 This tool is a Windows service that executes jobs sent from a client (ie, Badger) and, once the job is finished, returns the results to the client.
