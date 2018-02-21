@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/w7AAl3b.png" width="48">
+<img src="https://i.imgur.com/w7AAl3b.png" width="64">
 
 # Basic algorithm
 
