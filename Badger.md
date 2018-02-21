@@ -1,6 +1,6 @@
-# Goals
+<img src="https://i.imgur.com/1y4p7Jy.png" width="128">
 
-This C# app has the following main goals:
+This C# app enables the user to:
   * Generate the configuration file of a Simion app taking as input the definitions of all the classes and parameters using a GUI.
   * Allow the user to give several values to each parameter
   * Remote execution of each combination of parameter values
