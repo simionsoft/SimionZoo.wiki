@@ -1,5 +1,3 @@
-<img src="https://i.imgur.com/w7AAl3b.png" width="64">
-
 # Basic algorithm
 
 Reinforcement Learning (RL) agents learn from interaction with the environment (world), following this basic algorithm
