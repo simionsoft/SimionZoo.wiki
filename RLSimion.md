@@ -1,4 +1,4 @@
-![RLSimion logo](https://i.imgur.com 4fKGpc2.png)
+![RLSimion logo](https://i.imgur.com/4fKGpc2.png)
 
 # Basic algorithm
 
