@@ -1,3 +1,5 @@
+![RLSimion logo](https:  i.imgur.com 4fKGpc2.png)
+
 # Basic algorithm
 
 Reinforcement Learning (RL) agents learn from interaction with the environment (world), following this basic algorithm
