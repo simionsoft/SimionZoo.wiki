@@ -1,9 +1,12 @@
 # SimionZoo
-This project features a set of tools/applications designed to make experiments with Reinforcement Learning algorithms on control tasks with continuous state and action spaces. The main goal is to provide an easy-to-use environment in which end-users (no programming skills required) can design, run, and monitor/view experiments, and then analyze the results. The most prominent feature is that the parameters of an experiment can be given a set of values, and all the different combinations can be run in parallel using the built-in distributed execution mode. Currently, it targets Windows (x86 and x64) and Linux (x64).
+This project features a set of tools/applications designed to make experiments with Reinforcement Learning algorithms on control tasks with continuous state and action spaces. The main goal is to provide an easy-to-use environment in which end-users (no programming skills required) can design, run, and monitor/view experiments, and then analyze the results. The most prominent features are:
+- Experiment parameters can be given a set of values to perform a parameter sweep
+- All the different combinations can be run in parallel using the built-in distributed execution mode
+- It supports Windows (x86 and x64) and Linux (x64).
 
 ## Instructions
-End-users should read this guide.
-Developers should read this guide.
+End-users should read this [[guide|user-guide]].
+Developers should read this [[guide|developer-guide]].
 
 ## Main applications:
 - [[RLSimion|RLSimion]]: a C++ console application that does the actual Reinforcement Learning, taking an XML file as input and generating a log as output.
