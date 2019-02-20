@@ -14,6 +14,9 @@ The following components need to be installed from the Visual Studio Installer i
   * GitHub Extension for Visual Studio (recommended)
   * Microsoft Visual Studio Installer Projects (only required to create the Windows Herd Agent installer)
 
+## Windows compilation
+All the C# projects and all the C++ projects targeting Windows (those without _-linux_ in the name) should compile straight-forward. Just select the target (Debug/Release and x64/x86), right-click on the solution and click on _Build solution_.
+
 ## Linux compilation
 Visual Studio compiles Linux sources using a remote Linux machine that receives the source code and returns the generated binaries via SSH. To compile the source code for Linux, the connection to the Linux machine must be added in:
 `Tools->Options->Cross Platform->Connection Manager`
