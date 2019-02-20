@@ -10,8 +10,8 @@
 - /installers: the installer projects.
 - /packages: 3rd-party C# libraries managed by nuGet.
 - /RLSimion: the main project of RLSimion. Outputs an exe file.
--- /RLSimion/Common: common base classes used from several projects isolated here to avoid cyclic dependencies.
--- /RLSimion/Lib: an static library that includes all the funcionality of RLSimion.
--- /RLSimion/App: the main executable. Separated from the static library so that test projects can directly link the static lib
+  -- /RLSimion/Common: common base classes used from several projects isolated here to avoid cyclic dependencies.
+  -- /RLSimion/Lib: an static library that includes all the funcionality of RLSimion.
+  -- /RLSimion/App: the main executable. Separated from the static library so that test projects can directly link the static lib
 - /tests: unit-test projects are saved here in subfolders.
 - /tools: auxiliary tools (HerdAgent, ...)
