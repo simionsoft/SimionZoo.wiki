@@ -1,3 +1,5 @@
+[![Build Status](https://borjafdezgauna.visualstudio.com/SimionZoo-nightly-build/_apis/build/status/SimionZoo-nightly-build-.NET%20Desktop-CI?branchName=develop)](https://borjafdezgauna.visualstudio.com/SimionZoo-nightly-build/_build/latest?definitionId=2&branchName=develop)
+
 # SimionZoo
 This project features a set of tools/applications written in either C++ or C# designed to make experiments with Reinforcement Learning algorithms on control tasks with continuous state and action spaces. The main goal is to provide an easy-to-use environment in which end-users (no programming skills required) can design, run, and monitor/view experiments, and then analyze the results. The most prominent features are:
   - Experiment parameters can be given a set of values to perform a parameter sweep
@@ -12,7 +14,7 @@ Developers who want to compile the sources should read this [[guide|developer-gu
 
 ## Main applications:
 - [[RLSimion]]: a C++ console application that does the actual Reinforcement Learning, taking an XML file as input and generating a log as output.
-- [[Badger]]: a C# WPF GUI tool that allows to design experiments and run them locally or in remote machines.
+- [[Badger]]: a C# GUI tool that allows to design, run, visualize and analyze experiments.
 - [[Herd agent]]: a C# Windows service that needs to be installed in those machines intended to work as slaves from Badger.
 
 ## Acknowledgements
