@@ -14,12 +14,6 @@ Developers should read this [[guide|developer-guide]].
 - [[Badger]]: a C# WPF GUI tool that allows to design experiments and run them locally or in remote machines.
 - [[Herd agent]]: a C# Windows service that needs to be installed in those machines intended to work as slaves from Badger.
 
-The folder structure is described [[here|Folder structure]]
-
-The basic programming rules are given [[programming rules|Programming rules]].
-
-[[Here| Visual Studio 2015 stuff]] you can find how to set directories in new projects and some Visual Studio 2015/2017-related stuff. A mini-tutorial on how to use GitHub from Visual Studio 2015/2017 [[here|GitHub from Visual Studio 2015]].
-
 ## Acknowledgements
 The code features contributions from:
 - Unai Tercero (Badger and Herd Agent)
