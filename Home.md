@@ -12,7 +12,6 @@ Developers who want to compile the sources should read this [[guide|developer-gu
 
 ## Main applications:
 - [[RLSimion|RLSimion]]: a C++ console application that does the actual Reinforcement Learning, taking an XML file as input and generating a log as output.
-- [[SimionSrcParser]]: a C# program that parses the C++ code of a Simion app (only RLSimion, so far) and exports editable parameters to /config/definitions.xml
 - [[Badger]]: a C# WPF GUI tool that allows to design experiments and run them locally or in remote machines.
 - [[Herd agent]]: a C# Windows service that needs to be installed in those machines intended to work as slaves from Badger.
 
