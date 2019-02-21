@@ -5,9 +5,7 @@ Follow these steps to use SimionZoo:
 2. Install the herd agent in the machines you want to use to run the experiments (might be the same computer you use to design/monitor them):
 
   * `bin/HerdAgentInstaller.msi` (Windows x86/x64)
-  * `bin/HerdAgentInstaller-linux.sh` (Linux x64)
-
-> Mono must be installed in Linux to run .NET executables: `sudo apt install mono-devel`
+  * `sudo bin/HerdAgentInstaller-linux.sh` (Linux x64)
 
 3. Start designing/running experiments:
 
