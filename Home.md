@@ -6,14 +6,9 @@ This project features a set of tools/applications written in either C++ or C# de
   - The behavior of system can also be viewed live or after an experiment has finished
   - It supports Windows (x86 and x64) and Linux (x64).
 
-## Installation
-End-users who want to run the binaries should read this [[guide|user-guide]].
-Developers who want to compile the sources should read this [[guide|developer-guide]].
-
-## Main applications:
-- [[RLSimion]]: a C++ console application that does the actual Reinforcement Learning, taking an XML file as input and generating a log as output.
-- [[Badger]]: a C# GUI tool that allows to design, run, visualize and analyze experiments.
-- [[Herd agent]]: a C# Windows service that needs to be installed in those machines intended to work as slaves from Badger.
+## Getting started
+- End-users who want to run the binaries should read this [[guide|user-guide]].
+- Developers who want to compile the sources should read this [[guide|developer-guide]].
 
 ## Acknowledgements
 The code features contributions from:
