@@ -33,7 +33,7 @@ We are currently using a Virtual Machine that can be downloaded from [here](http
   * User name: simionzoo (same as the password)
   * OS: Ubuntu (x64)
 
-If you want to use your own machine, you need to install the following dependencies:
+If you want to use your own machine, you need to install the following VSLinux dependencies:  
 `sudo apt-get install openssh-server g++ gdb gdbserver`
 
 # About the source code
