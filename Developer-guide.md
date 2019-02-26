@@ -4,7 +4,7 @@ These are the main apps in this project:
   - [[Herd Agent]]: C# service/daemon process that is installed in the slave machines to receive job requests, run them and return the results.
   - [[RLSimion]]: C++ executable that does the actual simulation and Reinforcement Learning process. As input, it receives an XML file with the parameters of the experiment. As output, it generates log files and, if asked to, visualizes the experiment in real time.
 
-# Setting Visual Studio
+# Setting Up Visual Studio
 This project is developed using Visual Studio 2017 Community for all the target platforms: Windows (x86/x64) and Linux (x64).
 
 ## Components
