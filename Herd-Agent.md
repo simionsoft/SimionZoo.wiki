@@ -20,34 +20,24 @@ A job consists of a list of input files (to avoid sending over the same file mor
 
 `public class CJob`  
 `{`  
-  `public string name;`  
-  `public List<CTask> tasks;`  
-  `public List<string> inputFiles;`  
-  `public List<string> outputFiles;`  
-  `public Dictionary<string, string> renameRules;`  
+`  public string name;`  
+`  public List<Task> tasks;`  
+`  public List<string> inputFiles;`  
+`  public List<string> outputFiles;`  
+`  public Dictionary<string, string> renameRules;`  
 `}`  
 
 Each job has a name, a list of input files (which are sent with the job request), and a list of output files which are expected to be output by the tasks and returned to the client. If an input file should be copied to a different location in the herd agent's folder structure, rename rules can be added to _renameRules_, where the key is the path to the input file to be renamed, and the value is the name to be given in the host machine (herd agent).
 Each of the tasks is run on a separate process.
 
-`public class CTask`  
+`public class Task`  
 `{`  
-  `public string exe;`  
-  `public string arguments;`  
-  `public string pipe;`  
-  `public string name;`  
-`}`  
+`  public string exe;`  
+`  public string arguments;`  
+`  public string pipe;`  
+`  public string name;`  
+}`  
 
 The path to the exe file to be executed is set in _exe_, its arguments in _arguments_, the name of the task in _name_, and the name of the pipe in _pipe_. This pipe can be used by the executable file to send updates on the progress to the local HerdAgent service. Because at the time we programmed the lowest layer of the agent, it wasn't clear whether pipes over TCP were supported, we chose to make the executable messages to the local herd agent, which then sends them to the client via TCP. The progress of all the tasks is sent via the same port with a different XML tag. All the output files from all the tasks are sent in the same message, _after_ all tasks have finished.
 
 The _HerdAgent_ Windows service stores temporal copies of the input/output files in the _[HerdAgentInstallDir]/temp_ directory and, on startup, it deletes all the files/directories in this temporal directory that are at least 2 weeks old.
-
-# FAQ
-
-  * How do I start/stop the service if it's not running?
-
-  Start -> cmd (run as Administrator) -> net start/stop herdagent
-
-  * What ports do I have to open for the agent to be reached?
-
-  The installer should add the needed rules to bypass the Windows firewall. To install the agent, just right-click in Visual Studio on _Installers/Herd Agent installer project->install_
