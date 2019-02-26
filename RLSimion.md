@@ -1,5 +1,14 @@
 <img src="https://i.imgur.com/w7AAl3b.png" width="128">
 
+# Arguments
+
+Usage: `RLSimion.exe <configFile> [-pipe=<pipename>] [-requirements] [-local]`
+
+  - configFile: The name of the parameter configuration file (the extension should be `.simion.exp`, that is, an experimental unit with no forks).
+  - pipe: If we are monitoring the experiment, RLSimion will try to connect with the monitoring process via a pipe named `<pipename>`.
+  - requirements: If set, instead of running the experiment, the process will output the requirements of the experiment via the standard output. This is used from Badger before sending experiments to remote machines to determine the required files.
+  - local: If set, a graphical window will be created to visualize the experiment in real-time.
+
 # Basic algorithm
 
 Reinforcement Learning (RL) agents learn from interaction with the environment (world), following this basic algorithm
@@ -78,8 +87,3 @@ For example:
   `CSimionApp::get()->pLogger->addVarToStats<double>("TD-error", "TD-error", m_td);`  
 
 Of course, we are passing references to variables, so they need to be alive all the experiment (no local variables).
-
-# Executable arguments
-
-`RLSimion.exe inputfile.simion.exp [-pipe=pipename] [-printIOfiles]`
-The pipename should be given if we want to redirect the output to a named pipe (i.e. when launched remotely via a HerdAgent). The flag -printIOfiles prints in the standard output the inputs/outputs of a given experiment without actually running the experiment.
