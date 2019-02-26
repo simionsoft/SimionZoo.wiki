@@ -1,5 +1,3 @@
-[![Build Status](https://borjafdezgauna.visualstudio.com/SimionZoo-nightly-build/_apis/build/status/SimionZoo-nightly-build-.NET%20Desktop-CI?branchName=develop)](https://borjafdezgauna.visualstudio.com/SimionZoo-nightly-build/_build/latest?definitionId=2&branchName=develop)
-
 # SimionZoo
 This project features a set of tools/applications written in either C++ or C# designed to make experiments with Reinforcement Learning algorithms on control tasks with continuous state and action spaces. The main goal is to provide an easy-to-use environment in which end-users (no programming skills required) can design, run, and monitor/view experiments, and then analyze the results. The most prominent features are:
   - Experiment parameters can be given a set of values to perform a parameter sweep
