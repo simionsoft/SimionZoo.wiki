@@ -17,7 +17,7 @@ Follow these steps to install SimionZoo:
 
 3. Design, run and analyze experiments using:
 
-  * [Badger GUI](Bager-GUI---user-guide) (`bin/Badger.exe`) _currently only for Windows x86/x64_
-  * Command-line Badger (`bin/Badger-Console.exe`) _for Windows and Linux_
+  * [Badger GUI](Badger-GUI---user-guide) (`bin/Badger.exe`) _currently only for Windows x86/x64_
+  * [Command-line Badger](Badger-Console---user-guide) (`bin/Badger-Console.exe`) _for Windows and Linux_
 
 
