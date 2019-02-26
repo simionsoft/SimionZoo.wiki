@@ -15,9 +15,9 @@ Follow these steps to install SimionZoo:
 
     The service/daemon will start running as soon as you install them, and any time you boot the machine.
 
-3. Start designing/running experiments using either:
+3. Design, run and analyze experiments using:
 
-  * [[Badger GUI]] (`bin/Badger.exe`) _currently only for Windows x86/x64_
+  * [Badger GUI](Bager-GUI---user-guide) (`bin/Badger.exe`) _currently only for Windows x86/x64_
   * Command-line Badger (`bin/Badger-Console.exe`) _for Windows and Linux_
 
 
