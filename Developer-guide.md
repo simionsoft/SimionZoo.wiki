@@ -1,3 +1,9 @@
+# Main apps
+These are the main apps in this project:
+  - [[Badger]]: C# GUI app that allows the user to design, run and analyze experiments.
+  - [[Herd Agent]]: C# service/daemon process that is installed in the slave machines to receive job requests, run them and return the results.
+  - [[RLSimion]]: C++ executable that does the actual simulation and Reinforcement Learning process. As input, it receives an XML file with the parameters of the experiment. As output, it generates log files and, if asked to, visualizes the experiment in real time.
+
 # Setting Visual Studio
 This project is developed using Visual Studio 2017 Community for all the target platforms: Windows (x86/x64) and Linux (x64).
 
@@ -26,7 +32,6 @@ We are currently using a Virtual Machine that can be downloaded from [here](http
   * Port: 22
   * User name: simionzoo (same as the password)
   * OS: Ubuntu (x64)
-
 
 If you want to use your own machine, you need to install the following dependencies:
 `sudo apt-get install openssh-server g++ gdb gdbserver`
