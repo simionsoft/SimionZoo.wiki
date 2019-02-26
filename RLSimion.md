@@ -4,10 +4,10 @@
 
 Usage: `RLSimion.exe <configFile> [-pipe=<pipename>] [-requirements] [-local]`
 
-  - configFile: The name of the parameter configuration file (the extension should be `.simion.exp`, that is, an experimental unit with no forks).
-  - pipe: If we are monitoring the experiment, RLSimion will try to connect with the monitoring process via a pipe named `<pipename>`.
-  - requirements: If set, instead of running the experiment, the process will output the requirements of the experiment via the standard output. This is used from Badger before sending experiments to remote machines to determine the required files.
-  - local: If set, a graphical window will be created to visualize the experiment in real-time.
+  - _configFile_: The name of the parameter configuration file (the extension should be `.simion.exp`, that is, an experimental unit with no forks).
+  - _pipe_: If we are monitoring the experiment, RLSimion will try to connect with the monitoring process via a pipe named `<pipename>`.
+  - _requirements_: If set, instead of running the experiment, the process will output the requirements of the experiment via the standard output. This is used from Badger before sending experiments to remote machines to determine the required files.
+  - _local_: If set, a graphical window will be created to visualize the experiment in real-time.
 
 # Basic algorithm
 
