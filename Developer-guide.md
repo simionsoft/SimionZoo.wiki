@@ -35,7 +35,7 @@ We are currently using a Virtual Machine that can be downloaded from [here](http
 
 If you want to use your own machine, you need to install the following VSLinux dependencies:  
 `sudo apt-get install openssh-server g++ gdb gdbserver`  
-and OpenGL/FreeGlut-related dependencies:
+and OpenGL/FreeGlut-related dependencies:  
 `sudo apt-get install libgl1-mesa-dev libglew-dev libxi-dev`  
 
 # About the source code
