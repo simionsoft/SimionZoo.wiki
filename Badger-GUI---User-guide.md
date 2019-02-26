@@ -1,3 +1,5 @@
+<img src="https://i.imgur.com/1y4p7Jy.png" width="128">
+
 # Introduction
 This app allows us to:
   - Design an experiment, possibly giving several values to the same parameter
