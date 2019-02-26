@@ -8,6 +8,7 @@ This project features a set of tools/applications written in either C++ or C# de
 # Getting started
 - End-users who want to run the binaries should read this [[guide|user-guide]].
 - Developers who want to compile the sources should read this [[guide|developer-guide]].
+- [[FAQ]]
 
 # Acknowledgements
 The code features contributions from:
