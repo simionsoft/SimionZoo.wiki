@@ -24,3 +24,6 @@ We recommend you take one of the existing worlds (i.e. `worlds/underwater-vehicl
 You must implement a subclass of `Simion` (`simion.h`) that implements the following abstract methods:
 - `double selectAction(const State* s, Action* a);`. This is called every time-step so that the agent selects an action to execute. _s_ is the current state and the output action should be set to _a_ (the agent may give value only to a subset of the action variables). This method should return the probability by which the action was selected (currently ignored).
 - `double update(const State* s, const Action* a, const State* s_p, double r, double probability);`. This method is called to let the agent learn from an experience tuple `<s,a,s_p,r>` (probability should be ignored). It might be called more than once per time-step if _Experience-Replay_ is being used.
+
+## Linux/Windows compilation
+Since there is a different Visual Studio project for each target platform, new source files should be added to both projects to get the same features in both platforms.
