@@ -1,3 +1,5 @@
+<img src="https://i.imgur.com/1y4p7Jy.png" width="128">
+
 Command-line version of Badger (currently it only features a subset of features).
 
 Usage: `BadgerConsole.exe [-batch=<batchFilename>] [-clean] [-all] [-scan]`
