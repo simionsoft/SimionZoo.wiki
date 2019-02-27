@@ -1,6 +1,5 @@
-# Simion Experiment (simion.exp)
-
-In this file, all the configuration objects of a single experiment are saved as a hierarchy of nodes:
+# Experimental units (simion.exp)
+In this kind of files, all the configuration objects of a single experiment are saved as a hierarchy of nodes. Since they are experimental units, there will be no forked nodes:
 
     <RLSimion FileVersion="1.0.0.0">
       <RLSimion>
@@ -17,9 +16,8 @@ In this file, all the configuration objects of a single experiment are saved as 
     </RLSimion>
 
 
-# Badger Project (badger.proj)
-
-In this file, all the experiments opened in the editor are saved in a single file. Each experiment has embedded its fork in the hierarchy:
+# Project (simion.proj)
+We may save a set of experiments while we are editing them in the Editor tab for further editing. Each experiment may have several forks embedded within the parameter hierarchy (forked nodes that contain the different values given to the node):
 
     <BADGER-PROJECT FileVersion="1.0.0.0">
       <EXPERIMENT Name="example1">
@@ -49,11 +47,10 @@ In this file, all the experiments opened in the editor are saved in a single fil
        </EXPERIMENT>
      </BADGER-PROJECT>
 
-# Experiment batch (.simion.batch)
+# Batch (.simion.batch)
+Before executing a set of experiments with potentially forked nodes can be run, all the fork values are combined to produce a set of experimental units without any forks. A batch is the result of this operation: a file with references to experimental units ready for execution. Both the Monitor and Reports tabs take an experiment batch file as input because it is the file used in execution.
 
-When a set of experiments and all their variants (forks) is run, an experiment batch is created with references to simion experiments.
-
-Inside each experiment of the batch, the hierarchy of forks and values is saved first, and then, the set of experimental units inside the experiment. These experimental units are references pointing to a simion project inside the same folder of the batch. Beneath each experimental unit, we can find the value for each fork that was taken for that experimental unit:
+Inside the batch file, experimental units are organized by the source experiments. Also, although the experimental units contain no forks, the original fork hierarchy in each experiment is saved in the main batch file to allow fork-related analysis of the results. Furthermore, each experimental unit contains the sets of fork values that produced the specific experimental unit:
 
     <EXPERIMENT-BATCH>
       <EXPERIMENT Name="uv-cacla-pid">
