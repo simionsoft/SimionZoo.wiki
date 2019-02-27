@@ -10,6 +10,9 @@ This project features a set of tools/applications written in either C++ or C# de
 - Developers who want to compile the sources should read this [[guide|developer-guide]].
 - [[FAQ]]
 
+# Referencing the project
+If you use our software in your research, we kindly ask you to reference [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.2573299.svg)](https://doi.org/10.5281/zenodo.2573299).
+
 # Acknowledgements
 The code features contributions from:
   - Unai Tercero (Badger and Herd Agent)
