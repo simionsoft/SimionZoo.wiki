@@ -1,6 +1,8 @@
 # Goals
 
-This C# app is executed each time the source code of a simion app is recompiled, parsing it and outputting the hierarchical structure and parameters of the app. It mainly focuses on class constructors that take a pointer to a _CConfigNode_ node. This is a node in an XML file from which the values of the parameters are taken.
+This C# app is executed each time the source code of RLSimion is recompiled, parsing it and outputting the hierarchical structure and parameters of the app. It mainly focuses on class constructors that take a pointer to a _CConfigNode_ node. This is a node in an XML file from which the values of the parameters are taken. This diagram below represents the coupling between [[RLSimion]] and [[Badger]]:
+
+![SimionSrcParser - coupling between RLSimion and Badger](https://i.imgur.com/05fYIuO.png)
 
 # Constructors and parameters
 
