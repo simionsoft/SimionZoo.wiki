@@ -1,7 +1,12 @@
 RLSimion features the following controllers and agents:
 
-- Regular controllers, such as Proportional-Integrative-Derivative, Linear-Quadratic Regulator, or Variable-Speed Wind-Turbine controllers from Jonkman, Boukhezzar and Vidal[#Fernandez-Gauna2017]. Regular controllers are important as a reference for benchmarking. They can also be used to initialize RL agents[#Fernandez-Gauna2018].
-
+- Regular controllers
+  - Proportional-Integrative-Derivative (PID)
+  - Linear-Quadratic Regulator (LQR)
+  - Variable-Speed Wind-Turbine controllers
+    * Jonkman
+    * Boukhezzar
+    * Vidal[#Fernandez-Gauna2017]
 - Linear VFA-based Q-function algorithms
   - SARSA
   - Q-Learning
@@ -19,4 +24,4 @@ RLSimion features the following controllers and agents:
 - Deep RL methods
   - DQN
   - Double-DQN
-  - DDPG.
+  - DDPG
