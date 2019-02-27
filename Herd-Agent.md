@@ -4,7 +4,7 @@ The Herd Agent is a Windows service/Linux daemon that executes jobs sent from a 
 
 # Host / Client design
 
-All the networking functionality is implemented in the _Herd_ project. The classes that used by the client of the service (Shepherd) and the host service (HerdAgent) inherit both from JobDispatcher, which implements methods to send jobs and receive the results back asynchronously. Most of the messages used in the protocol are based on XML.
+All the networking functionality is implemented in the _Herd_ project. The classes used by the client of the service (Shepherd) and the host service (HerdAgent) both inherit from JobDispatcher, which implements methods to send jobs and receive the results back asynchronously. As in the rest of the project, messages in the protocol are based on XML.
 
 # Agent discovery
 
