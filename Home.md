@@ -8,7 +8,7 @@ This project features a set of tools/applications written in either C++ or C# de
 # Getting started
 - End-users who want to run the binaries should read this [[guide|user-guide]].
 - Developers who want to compile the sources should read this [[guide|developer-guide]].
-- [[FAQ]]
+- Frequently asked questions ([[FAQ]])
 
 # Referencing the project
 If you use our software in your research, we kindly ask you to reference [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.2573299.svg)](https://doi.org/10.5281/zenodo.2573299).
