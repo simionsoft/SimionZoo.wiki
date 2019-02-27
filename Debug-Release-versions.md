@@ -13,4 +13,4 @@ To debug RLSimion, just run the debug version of the standalone console applicat
 To debug the Herd Agent, you can attach to the service or run the standalone console application (shares code with the service)
 
 ## SimionSrcParser
-After compiling RLSimion-Lib, the Release version of the SimionSrcParser is called (should be in /bin). To debug the SimionSrcParser, just debug the project from Visual STudio, passing the input source directory as an argument: `SimionSrcParser <inputDir> <outputFile>`
+After compiling RLSimion-Lib, the Release version of the SimionSrcParser is called (should be in /bin). To debug the SimionSrcParser, just debug the project from Visual Studio, passing the input source directory as an argument: `SimionSrcParser <inputDir> <outputFile>`
