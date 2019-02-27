@@ -2,13 +2,17 @@
 
 RLSimion is a C++ app that allows to use Reinforcement Learning algorithms on continuous control problems. It features several built-in **simulated environments** with their visualizations ([here](simulated-worlds)) and **controllers/RL agents** ([here](Controllers-and-agents)).
 
-# Arguments
+# How it works
 Usage: `RLSimion.exe <configFile> [-pipe=<pipename>] [-requirements] [-local]`
 
 - _configFile_: The name of the parameter configuration file (the extension should be `.simion.exp`, that is, an experimental unit with no forks).
 - _pipe_: If we are monitoring the experiment, RLSimion will try to connect with the monitoring process via a pipe named `<pipename>`.
 - _requirements_: If set, instead of running the experiment, the process will output the requirements of the experiment via the standard output. This is used from Badger before sending experiments to remote machines to determine the required files.
 - _local_: If set, a graphical window will be created to visualize the experiment in real-time.
+
+The scheme below represents a simplified UML diagram of the app and the classes involved:
+
+![RLSimion - UML diagram](https://i.imgur.com/Ib2z48V.png)
 
 # Programming notes
 ## Basic algorithm
@@ -41,7 +45,7 @@ On the other hand, if we use 2 episodes per evaluation, the number of episodes w
 
 ## Binding parameters with GUI (Badger)
 
-Parameters that are to be set from GUI application (Badger) are embbeded within the source code. They get their value from an XML node (ConfigNode) on construction, and they are defined using of the following classes in `parameters.h`:. 
+Parameters that are to be set from GUI application (Badger) are embbeded within the source code. They get their value from an XML node (ConfigNode) on construction, and they are defined using of the following classes in `parameters.h`: 
 
 * DOUBLE_PARAM : real number. For example:  
   `m_startOffset = DOUBLE_PARAM(pConfigNode, "Start-Offset", "Normalized time from which the schedule will begin [0...1]", 0.0);`  
@@ -78,6 +82,8 @@ Parameters that are to be set from GUI application (Badger) are embbeded within 
 		  `{"Extended-Boukhezzar",CHOICE_ELEMENT_NEW<ExtendedWindTurbineBoukhezzarController>}`
 	  `});`
   `}`  
+
+All this parameters are parsed by [[SimionSrcParser]] automatically after compiling the source code in Visual Studio (via a Custom Build Step).
 
 # Statistics
 
