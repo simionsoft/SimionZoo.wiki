@@ -1,21 +1,6 @@
 <img src="https://i.imgur.com/w7AAl3b.png" width="128">
 
-RLSimion is a C++ app that allows to use Reinforcement Learning algorithms on continuous control problems. It features several built-in simulated environments:
-
-- _Mountain car_: classical problem in the control literature. The car must be driven to the top of a hill
-- _Swing-up pendulum_: another classical control problem in which the goal is to swing the pendulum until it stands up
-- _Double pendulum_: similar problem with two pendulums
-- _Balancing pole_: a car beneath a pole must be driven without allowing the pole to fall
-- _Underwater vehicle_: an underwater vehicle must be controlled to follow the setpoint
-- _Pitch control_: it simulates the pitching control of an airplane that must follow a setpoint
-- _Robot control_: a robot must be driven toward the goal position
-- _Push-box 1_: one robot push a box toward the goal position
-- _Push-box 2_: two robots push a box toward the goal position
-- _Pull-box 1_: one robot linked to a box pull the box toward the goal position
-- _Pull-box 2_: two robots linked to a box by a rope pull the box toward the goal position
-- _Rain car_: simple test environment in which the goal is to drive a car underneath a tree as fast as possible
-- _Wind-turbine_: a 2-mass model of a Variable-Speed Wind Turbine in which the agent controls the blade pitch and the generator's torque to keep the generated electrical power as close as possible to the nominal value
-- _FAST Wind-turbine_: realistical model that simulates a Variable-Speed Wind Turbine based on OpenFASTv2
+RLSimion is a C++ app that allows to use Reinforcement Learning algorithms on continuous control problems. It features several built-in simulated environments with their visualizations ([here](worlds)) and controllers/RL agents ([here](agents)).
 
 # Arguments
 Usage: `RLSimion.exe <configFile> [-pipe=<pipename>] [-requirements] [-local]`
