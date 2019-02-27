@@ -19,7 +19,7 @@
 - _FAST Wind-turbine_: realistic model that simulates a Variable-Speed Wind Turbine using [OpenFAST](https://github.com/OpenFAST/openfast)
 
 # Visualizations
-All the worlds feature visualizations that use a built-in minimal OpenGL graphical engine. Examples:
+All the worlds feature visualizations that use a built-in minimal OpenGL graphical engine. The XML files that define the visualization for each world can be located in `/config/scenes/`. Examples of these visualizations:
 
 ## Mountain-car
 ![Mountain-car visualization](https://i.imgur.com/DHEjnJO.png)
