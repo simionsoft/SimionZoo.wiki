@@ -10,7 +10,7 @@
 # RLSimion
 ## How do I create a new simulation environment (_World_)?
 You must implement a subclass from base class `DynamicModel` (`worlds/world.h`) that implements the following methods:
-- Constructor(ConfigNode* pParameters): used to construct and initialize the world.
+- `constructor(ConfigNode* pParameters)`: used to construct and initialize the world.
   - *State variables* are defined by calling `addStateVariable(NAME,UNITS,MIN_VALUE,MAX_VALUE,CIRCULAR);`, where `NAME` is the name of the state variable, `UNITS` is the units in which the value of the variable is expressed, the range of values is given by `[MIN_VALUE,MAX_VALUE]` (_Note: use literal values so that the parser can parse them_), and `CIRCULAR` is a boolean that indicates whether it's a circular type of variable, such as angles (`false` if not given).
   - *Action variables* are similarly defined calling `addActionVariable(NAME,UNITS,MIN_VALUE,MAX_VALUE);`
   - Parameter templates in `parameters.h` can be used so that they can be configured from Badger at design time.
