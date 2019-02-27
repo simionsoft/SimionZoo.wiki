@@ -1,6 +1,6 @@
 <img src="https://i.imgur.com/4fKGpc2.png" width="128">
 
-This tool is a Windows service that executes jobs sent from a client (ie, Badger) and, once the job is finished, returns the results to the client.
+The Herd Agent is a Windows service/Linux daemon that executes jobs sent from a client (i.e, Badger) and, once the job is finished, returns the results to the client.
 
 # Host / Client design
 
