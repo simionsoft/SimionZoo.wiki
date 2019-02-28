@@ -1,4 +1,4 @@
-# System architecture
+# Architecture
 SimionZoo provides two main applications for the end-user: Badger and the Herd Agent service. Experiments are designed in Badger, which also sends them to be run by the slave machines running the Herd Agent service. This means you have decide which machines will be used as slaves to actually run the experiments and which one will be used as master to design, send, monitor and analyze the results.
 
 # Installation
@@ -16,8 +16,10 @@ Follow these steps to install SimionZoo:
     The service/daemon will start running as soon as you install them, and any time you boot the machine.
 
 3. Design, run and analyze experiments using:
-
   * [Badger GUI](Badger-GUI---user-guide) (`bin/Badger.exe`) _currently only for Windows x86/x64_
   * [Command-line Badger](Badger-Console---user-guide) (`bin/Badger-Console.exe`) _for Windows and Linux_
+
+# Frequently Asked Questions by users
+A specific FAQ targeting end-users can be found [here](User-FAQ).
 
 
