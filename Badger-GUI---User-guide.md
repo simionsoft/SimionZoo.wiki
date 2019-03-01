@@ -9,7 +9,7 @@ This app allows us to:
     - in real-time (local execution)
     - off-line (after concluding the experiments)
 
-# Tutorial
+# Quick walk-through
 Badger has three tabs: Editor, Monitor and Reports. In this tutorial we will take a quick look at them.
 
 ## Editor
