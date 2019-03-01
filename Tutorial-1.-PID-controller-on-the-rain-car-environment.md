@@ -1,0 +1,68 @@
+# Objectives
+In this first tutorial, we will configure and run a simple experiment. We will start by using a simple Proportional Integrative Derivative controller (no Reinforcement Learning yet, please be patient! ;) on a very simple problem we designed for testing purposes: the rain-car problem. In this tutorial, we will cover the most basic aspects of _Badger_: experiment design, parameter forks, local and remote executions, and result analysis.
+
+In this control problem, we have to move a car along the _x_ axis and make it reach the tree as fast as possible to avoid getting wet by the rain. Below, a screenshot of the visualization that represents the problem:
+
+![Rain-car problem](https://i.imgur.com/OHhoDBK.png)
+
+# Designing the experiment
+The first tab we see when we start _Badger_ (`/bin/Badger.exe`) is the Editor tab, which will show up empty.
+
+![Badger - Editor - empty](https://i.imgur.com/PrdeQrB.png)
+
+We will create a new experiment by clicking the `New` button (![Badger new experiment button](https://i.imgur.com/1PssEvO.png)). This will create a new experiment configuration. All the parameters are shown in orange because they haven't yet been assigned a value and thus, each has its default value.
+
+![Badger - Editor - new](https://i.imgur.com/cQLNHmb.png)
+
+## Configuring the parameters
+Parameters are organized by object class. We will set the parameters of the main classes one by one.
+
+### Log
+Here we configure what kind of episodes and how often they are logged. In this tutorial, we will only run one episode, so it will be enough to:
+* `Num-Functions-Logged = 0`. PID controllers do not learn any function, so there is no need to save any function.
+* `Log-Freq = 0.25`. We will leave the default value, which means that the system variables will be saved every _0.25 s_.
+* `Log-Eval-Episodes = true`. The only episode in this experiment will be an evaluation of a controller, so we want evaluation episodes to be logged.
+* `Log-Training-Episodes = false`. No need to log training episodes because none will be run.
+* `Log-Functions = false`. No functions to be saved
+
+## World
+These parameters determine the environment where the experiment will take place and the dynamic model's parameters:
+* `Num-Integration-Steps = 4` and `Delta-T = 0.01`. The first parameter sets the number of integration steps between control steps. We will leave the default value. The second parameter determines the time (_s_) between control steps. Together, they mean that the agent will update the action executed every `0.01 s` and the dynamical model will use `4` integration steps between every two control steps.
+* `Dynamic-Model = Rain-car`. Here we select the environment from a drop-down combo-box.
+
+## Experiment
+The Experiment parameters control general parameters of the experiment:
+* `Random-Seed = 1`. Random number will be generated using seed `1`. This parameter can be used to generate different runs of the same experiment but different sequences of random numbers.
+* `Number-Episodes = 0`. This means no training episode will be done, only an evaluation episode.
+* `Eval-Freq = 1`. This parameter determines how many training episodes are performed between evaluations. Since there is no training to be done, we can set this parameter to either `0` or `1`, and the experiment will consist on only one evaluation episode.
+* `Progress-Update-Freq = 1.0`. When an experiment is executed remotely, this parameter sets how many seconds will elapse between progress updates. We will leave the default value, so that the progress is updated once per second.
+* `Episode-Length = 30.0`. The length in seconds of every episode. We will set it to half a minute.
+
+## SimGod
+> SimGod = the simulation god!
+
+This object controls all the learning process and thus, holds global learning parameters. We will do no learning in this tutorial, so we will disable or ignore most of the parameters:
+* `Freeze-Target-Function = false` and `Target-Function-Update-Freq = 100`. These two parameters are used with algorithms that use two copies of the function being learned for improved stability: the online and the target function. For example, Double-QLearning uses this technique. Since we aren't using any such algorithm, it doesn't really matter the values given to these parameters.
+* `Gamma = 0.9`. This is a parameter that defines how much future rewards are valued to learn the value of the current action. This parameter is typically around `0.9` in the literature.
+* `Use-Importance-Weights = false`. This is an experimental parameter used only with off-line algorithms. We will leave the default value since it's going to be ignored by any regular controller any way.
+* `State-Feature-Map = false` and `Action-Feature-Map = false`. These two parameters determine how to map continuous states and actions to the weights of a function. No function is going to be learned so we will just disable them both.
+* `Experience-Replay = false`. This parameter is used to configure Experience Replay, which basically stores experience tuples `<s,a,s_p,r>` and uses them to train the agent with past experience between control steps. This breaks the temporal correlation and is expected to give a faster and more stable learning. For now, we disable it.
+
+## Simions
+> Simion = simulation minion (an agent). Yeah, we like silly metaphors and names!
+
+* `Simion = Controller`. We select a controller in the last drop-down list and new parameters appear.
+* `Controller = PID`.
+* `Input-Variable = position-deviation`. PID controllers output an action that is a function of an error state variable. In this problem, the error state variable is `position-deviation`.
+* `Output-Action = acceleration`. We link the output of the controller to the only action in this problem, the acceleration of the car.
+
+The next three parameters are the Proportional gain (KP), Integrative gain (KI) and Derivative gain (KD):
+* `KP: Schedule = Constant, Value = 1.0`
+* `KI: Schedule = Constant, Value = 0.0`
+* `KD: Schedule = Constant, Value = 0.0`
+
+Schedules can be used to apply time functions (decays are very typical in RL). We will use constant values and a simple proportional controller, so we can leave _KI_ and _KD_ null.
+
+# Running the experiment
+
+
