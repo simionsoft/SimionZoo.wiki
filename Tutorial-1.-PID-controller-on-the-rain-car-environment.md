@@ -14,6 +14,10 @@ We will create a new experiment by clicking the `New` button (![Badger new exper
 
 ![Badger - Editor - new](https://i.imgur.com/cQLNHmb.png)
 
+First, we will give the experiment a meaningful name in the header tab:
+
+![Experiment tab header](https://i.imgur.com/BVi06pN.png)
+
 ## Configuring the parameters
 Parameters are organized by object class. We will set the parameters of the main classes one by one.
 
@@ -36,7 +40,7 @@ The Experiment parameters control general parameters of the experiment:
 * `Number-Episodes = 0`. This means no training episode will be done, only an evaluation episode.
 * `Eval-Freq = 1`. This parameter determines how many training episodes are performed between evaluations. Since there is no training to be done, we can set this parameter to either `0` or `1`, and the experiment will consist on only one evaluation episode.
 * `Progress-Update-Freq = 1.0`. When an experiment is executed remotely, this parameter sets how many seconds will elapse between progress updates. We will leave the default value, so that the progress is updated once per second.
-* `Episode-Length = 30.0`. The length in seconds of every episode. We will set it to half a minute.
+* `Episode-Length = 60.0`. The length in seconds of every episode. We will set it to half a minute.
 
 ## SimGod
 > SimGod = the simulation god!
@@ -63,6 +67,23 @@ The next three parameters are the Proportional gain (KP), Integrative gain (KI) 
 
 Schedules can be used to apply time functions (decays are very typical in RL). We will use constant values and a simple proportional controller, so we can leave _KI_ and _KD_ null.
 
-# Running the experiment
+# Running the experiment locally
+Simply press the _Play_ button on the header tab (![Experiment tab header](https://i.imgur.com/BVi06pN.png)). We will see a real-time visualization of the simulation.
 
+![Mountain-car real-time visualization](https://i.imgur.com/aiQicii.png)
+
+On the right, all the state variables and stats are shown as meters, and functions would be shown below if there was any to be learned. The visualization is real-time in the sense that what we see is the current state of the system. Beware, the simulation time may be faster than real time. The environment is drawn after simulating a control step. This means that, if simulating `0.01s` and drawing a frame takes less than `0.01s`, we will see the simulation go faster than real-time. This is by design. For _true real-time_ visualizations, we must wait until the experiment is finished and run the off-line visualization.
+
+In this first experiment, we will see the car go toward the tree, past it, and oscillate around it. Although this is beyond the scope of this first tutorial, the reason is that we are setting the acceleration as a function of the position.
+
+The natural next step is to try giving _KP_ different value to choose the most appropriate.
+
+# Giving parameters multiple values
+The way to do this is by _forking_ a parameter (creating several instances of the same parameter). We do this Right-clicking on the name of the _Value_ parameter:
+
+![Fork a parameter](https://i.imgur.com/ErwY2Dp.png)
+
+The parameter now will be forked:
+
+![Forked parameter](https://i.imgur.com/7NE6NCE.png)
 
