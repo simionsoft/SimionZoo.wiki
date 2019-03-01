@@ -68,7 +68,11 @@ The next three parameters are the Proportional gain (KP), Integrative gain (KI) 
 Schedules can be used to apply time functions (decays are very typical in RL). We will use constant values and a simple proportional controller, so we can leave _KI_ and _KD_ null.
 
 # Running the experiment locally
-Simply press the _Play_ button on the header tab (![Experiment tab header](https://i.imgur.com/BVi06pN.png)). We will see a real-time visualization of the simulation.
+Simply press the _Play_ button on the header tab:
+
+![Experiment tab header](https://i.imgur.com/BVi06pN.png)
+
+We will see a real-time visualization of the simulation.
 
 ![Mountain-car real-time visualization](https://i.imgur.com/aiQicii.png)
 
@@ -86,4 +90,20 @@ The way to do this is by _forking_ a parameter (creating several instances of th
 The parameter now will be forked:
 
 ![Forked parameter](https://i.imgur.com/7NE6NCE.png)
+
+On the header, we can give this fork an alias (i.e., if we are to fork to parameters named _Value_ we can given one alias _KP-Value_ and the other _KD-Value_). We can also add and remove values (![add fork value](https://i.imgur.com/NM6oWtK.png) and ![remove fork value](https://i.imgur.com/IHq2pPs.png)). We will add two values by clicking twice on the _Add_ button. Now we can traverse these values with the left and right arrows and change the three values:
+
+![Traverse and edit fork values](https://i.imgur.com/xmfZGSt.png)
+
+We will use set three different values: `1.0`, `0.75` and `0.5`. Note that the number beside the name of the experiment on the header tab has been updated to `(3)`. This means that this experiment will result in three experimental units, that is, three different combinations of parameters.
+
+# Remote execution
+To execute all three experimental units concurrently (if possible, depending on the available hardware resources), we must press the _Launch_button on the top:
+
+![Launch button](https://i.imgur.com/HjJvDF9.png)
+
+A dialog window will ask where we want to store the experimental units and the results. This is stored in a [batch file](File-types#batches-simionbatch) (_.simion.batch_), which references all the experimental units, each created in a separate folder inside the folder where the batch file is saved.
+
+Badger will switch the view to the Monitor tab:
+
 
