@@ -95,7 +95,7 @@ On the header, we can give this fork an alias (i.e., if we are to fork to parame
 
 ![Traverse and edit fork values](https://i.imgur.com/xmfZGSt.png)
 
-We will use set three different values: `1.0`, `0.75` and `0.5`. Note that the number beside the name of the experiment on the header tab has been updated to `(3)`. This means that this experiment will result in three experimental units, that is, three different combinations of parameters.
+We will use set three different values: `1.0`, `0.5` and `0.1`. Note that the number beside the name of the experiment on the header tab has been updated to `(3)`. This means that this experiment will result in three experimental units, that is, three different combinations of parameters.
 
 # Remote execution
 To execute all three experimental units concurrently (if possible, depending on the available hardware resources), we must press the _Launch_button on the top:
@@ -106,4 +106,38 @@ A dialog window will ask where we want to store the experimental units and the r
 
 Badger will switch the view to the Monitor tab:
 
+![Badger - monitor i](https://i.imgur.com/XfA4Yac.png)
 
+On the left we see the list of available agents (local agents are deselected by default). In this case, we have in the same subnet two Herd-Agents (one running on a 4-core Linux-64 machine, the other on a Win-32 2-core machine).
+
+We next press the _Play_ button and see the evolution of the experiment:
+
+![Badger - monitor ii](https://i.imgur.com/qPs6h7Y.png)
+
+This is a very short experiment with only one evolution episode. This means that:
+* The plot on the upper-right will not show anything because there is only one evaluation (it needs at least two evaluations).
+* The experiment finishes nearly instantly.
+
+We can see the complete log files of each experimental unit if we press on one of the _Flask_ icons (![Flask icon](https://i.imgur.com/NZHzSaA.png)).
+
+# Analysis of the results
+We next press the _Reports_ button (![Reports button](https://i.imgur.com/HUiiXkg.png)) and Badger will swicth to the _Reports tab:
+
+![Badger reports](https://i.imgur.com/uDMjlv2.png)
+
+On the top left we see a list of the experiments (only one: _Tutorial-1-PID-mountain-car_) with the hierarchy of forks (only one: _Value_ since we didn't give it an alias) and the values given to each forked parameter (three: `1.0`, `0.5` and `0.1`).
+
+Below the experiment list, we can select a subset of the variables. We will select _position_ and _reward_. In both cases, we will leave _Last evaluation_ selected, since we are only interested in the last (and only) evaluation episode.
+
+
+Now we will press the _Generate reports_ button (![Generate reports button](https://i.imgur.com/AJVKsFB.png)) and Badger will generate two reports, one for the variable _position_:
+
+![Report - position](https://i.imgur.com/MuOBCEW.png)
+
+We see that the oscillations are bigger the lower the _KP_ gain is. Below, some statistics are calculated for each experimental unit. Similarly, the other report shows the rewards obtained by the controller during the simulation:
+
+![Report - reward](https://i.imgur.com/gNZ8mC7.png)
+
+Most interesting is that the look of the plots can be tuned by pressing _Settings_ (![Plot settings button](https://i.imgur.com/uROLC2e.png)) and then saved as a publication-ready _.eps_ vectorial image by pressing _Save_ ![Plot save button](https://i.imgur.com/2rxuBMp.png).
+
+This is the end of this tutorial. Next, we will start using RL algorithms and covering more advanced aspects of the framework.
