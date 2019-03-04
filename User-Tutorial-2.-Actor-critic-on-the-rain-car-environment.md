@@ -73,6 +73,6 @@ Finally, we will make a second query with only this experimental unit where `Eps
 
 ![All evaluation episodes - best experimental unit](https://i.imgur.com/TO3Y91T.png)
 
-We see a set of tracks, each of them corresponding to the evolution over time in a different evaluation episode. The index of the evaluation episode has been added to Id of each track to identify them properly. If we click on the plot's _Settings_ button (![plot settings](https://i.imgur.com/uROLC2e.png)), we can select only the best evaluation episodes (i.e., episodes number 6, 7 and 9), change the labels and font. Now, we can save the function (![save the function button](https://i.imgur.com/2rxuBMp.png) to produce a publication-ready plot in .svg and .png formats:
+We see a set of tracks, each of them corresponding to the evolution over time in a different evaluation episode. The index of the evaluation episode has been added to Id of each track to identify them properly. If we click on the plot's _Settings_ button (![plot settings](https://i.imgur.com/uROLC2e.png)), we can select only the best evaluation episodes (i.e., episodes number 6, 7 and 9), change the labels and font. Now, we can save the function (![save the function button](https://i.imgur.com/2rxuBMp.png)) to produce a publication-ready plot in .svg and .png formats:
 
 ![custom plot saved](https://i.imgur.com/DJrxcw7.png)
