@@ -13,6 +13,8 @@ In this control problem, we have to move a car along the _x_ axis and make it re
 ![Rain-car problem](https://i.imgur.com/OHhoDBK.png)
 
 # Tutorial
+Basically, a [PID controller](https://en.wikipedia.org/wiki/PID_controller) is one of the most commonly used controllers that outputs an action (command) that depends on some error variable. In this environment, the error variable is `position-deviation`, which is the relative position of the car with respect to the goal position under the tree. In another words, this variable represents the error.
+
 ## Design the experiment
 The first tab we see when we start _Badger_ (`/bin/Badger.exe`) is the Editor tab, which will show up empty.
 
