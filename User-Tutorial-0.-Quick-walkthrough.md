@@ -68,4 +68,4 @@ Below the list of variables, we have some additional parameters:
 
 Once all the parameters are set, we can run the query (button above the parameters). The log query result will be shown on the right as a set of plots (one for each variable selected) and statistics. On the right of the plots, the _Settings_ button allows us to modify: the font of the text, the placement/visibility of the legend, which tracks to show, and so on. In the statistics below, we can right-click on one of the tracks (experimental units) and visualize the experiment off-line (_Right-click->View experiment_) or the value functions learned by the agents (_Right-click->View functions_).
 
-Now, go to the [next tutorial](User-Tutorial-1.-PID-controller-on-the-rain-car-environment).
+Now, you can go to the [next tutorial](User-Tutorial-1.-PID-controller-on-the-rain-car-environment).
