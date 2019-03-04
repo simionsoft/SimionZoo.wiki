@@ -17,12 +17,11 @@ Follow these steps to install SimionZoo:
 
 3. Design, run and analyze experiments using *Badger* (the main app):
   * GUI: (`bin/Badger.exe`) _currently only for Windows x86/x64_
+    There are several tutorials in this wiki to learn how to use _Badger_:  
+      * [Tutorial #0](User-Tutorial-0.-Quick-walkthrough): Quick walk-trough  
+      * [Tutorial #1](User-Tutorial-1.-PID-controller-on-the-rain-car-environment): Using a controller on the rain-car test environment.  
+      * [Tutorial #2](User-Tutorial-2.-Q-Learning-on-the-rain-car-environment): Using a Q-Learning agent on the rain-car test environment.
   * [Command-line Badger](Badger-Console---user-guide) (`bin/Badger-Console.exe`) _for Windows and Linux_
-
-  There are several tutorials in this wiki to learn how to use _Badger_:  
-    * [Tutorial #0](User-Tutorial-0.-Quick-walkthrough): Quick walk-trough  
-    * [Tutorial #1](User-Tutorial-1.-PID-controller-on-the-rain-car-environment): Using a controller on the rain-car test environment.  
-    * [Tutorial #2](User-Tutorial-2.-Q-Learning-on-the-rain-car-environment): Using a Q-Learning agent on the rain-car test environment.
 
 # FAQ
 ## Herd Agent
