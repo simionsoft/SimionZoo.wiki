@@ -9,6 +9,9 @@ This project features a set of tools/applications written in either C++ or C# de
 - End-users who want to run the binaries should read this [[guide|user-guide]].
 - Developers who want to compile/adapt the sources should read this [[guide|developer-guide]].
 
+# Contribute
+Feel free to contribute to this project by either submitting pull-requests or send us an email if you want part of the team behind this project.
+
 # Referencing the project
 If you use our software in your research, we kindly ask you to reference [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.2573299.svg)](https://doi.org/10.5281/zenodo.2573299).
 
