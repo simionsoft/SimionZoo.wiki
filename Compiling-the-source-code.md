@@ -1,4 +1,4 @@
-#Setting Up Visual Studio
+# Setting Up Visual Studio
 This project is developed using Visual Studio 2017 Community for all the target platforms: Windows (x86/x64) and Linux (x64).
 
 ## Installation
