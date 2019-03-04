@@ -55,8 +55,24 @@ We will fork two parameters: `Epsilon` (values `0.1`, `0.2` and `0.3`), and `Alp
 Just click _Launch_, save the experiment batch, select the Herd Agents you want to use, and click _Play_. Depending on the number of Herd Agents selected and the number of CPU cores each has, the experiment will produce a different number of jobs, each with a potentially different number of tasks. Once finished, press the _Reports_ button (![Badger reports button](https://i.imgur.com/HUiiXkg.png)).
 
 ## Analyse the results
-### Select the best experimental unit
 In the _Variable selection_ window, choose `reward/r` with `Evaluation averages`. This will produce one track for each experimental unit in which each point represents a value in a different evaluation episode of the experimental unit.
 
 ![Badger - Reports - All Evaluation Averages](https://i.imgur.com/3pTgzen.png)
 
+Looking at the stats below, we can see that the best performance was obtained with parameters `Epsilon = 0.2` and `Alpha = 0.001`. Looking at the plot above we can also see that this best performance doesn't correspond to the last evaluation episode. This happens commonly in RL: the quality of a policy may decay with time. We will visualize this experiment off-line right-clicking on that experiment in the table with the statistics and selecting _Visualize-Experiments_.
+
+![Badger - Reports - Offline experiment visualization](https://i.imgur.com/FXupBzK.png)
+
+From the new window that will pop-up, we can explore the evaluation episodes with the keyboard's left and right arrows. We can also speed-up or down the playing rate with the up and down arrows. In Episode 8, for example, the car stabilizes around the position were the agent receives the greatest reward. Below the visualization we can now see the evolution of the functions learned by the agent. Take into account that these functions are generated using interpolation from the functions logged in the experiments, which is controlled by parameter `Log/Num-Functions-Logged`.
+
+We can also directly analyse the functions logged in the experiment by right-clicking on the experiment in the statistics table and selecting _Visualize-Functions_. From this window, we can traverse the episodes and functions (if more than one was logged in the experiment), and also save all the logged instances of the functions as images.
+
+![Badger - Reports - Visualize functions](https://i.imgur.com/CHvJSYy.png)
+
+Finally, we will make a second query with only this experimental unit where `Epsilon = 0.2` and `Alpha = 0.001`. First, we will enable `Use fork selection` on the left and deselect on the experiment/fork hierarchy above all but those two values. Now, select `position-deviation` with `All evaluations`, and make the query.
+
+![All evaluation episodes - best experimental unit](https://i.imgur.com/TO3Y91T.png)
+
+We see a set of tracks, each of them corresponding to the evolution over time in a different evaluation episode. The index of the evaluation episode has been added to Id of each track to identify them properly. If we click on the plot's _Settings_ button (![plot settings](https://i.imgur.com/uROLC2e.png)), we can select only the best evaluation episodes (i.e., episodes number 6, 7 and 9), change the labels and font. Now, we can save the function (![save the function button](https://i.imgur.com/2rxuBMp.png) to produce a publication-ready plot in .svg and .png formats:
+
+![custom plot saved](https://i.imgur.com/DJrxcw7.png)
