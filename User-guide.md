@@ -4,7 +4,7 @@ SimionZoo provides two main applications for the end-user: Badger and the Herd A
 # Installation
 Follow these steps to install SimionZoo:
 
-1. Download the binaries from [here](../releases/latest). It includes both Windows and Linux binaries.
+1. Download the binaries [here](../releases/latest). It includes both Windows and Linux binaries.
 
 2. Install the Herd Agent service in the machines you want to use to run the experiments (might be the same computer you use to design/monitor them) using either:
 
@@ -15,17 +15,21 @@ Follow these steps to install SimionZoo:
 
     The service/daemon will start running as soon as you install them, and any time you boot the machine.
 
-3. Design, run and analyze experiments using:
-  * Badger
-    * using the GUI: (`bin/Badger.exe`) _currently only for Windows x86/x64_
-    * using the [Command-line Badger](Badger-Console---user-guide) (`bin/Badger-Console.exe`) _for Windows and Linux_
+3. Design, run and analyze experiments using *Badger* (the main app):
+  * GUI: (`bin/Badger.exe`) _currently only for Windows x86/x64_
+  * [Command-line Badger](Badger-Console---user-guide) (`bin/Badger-Console.exe`) _for Windows and Linux_
 
-  There are several tutorials to learn how to use _Badger_:
-  * [Tutorial #0](User-Tutorial-0.-Quick-walkthrough): Quick walk-trough
-  * [Tutorial #1](User-Tutorial-1.-PID-controller-on-the-rain-car-environment): Using a controller on the rain-car test environment.
-  * [Tutorial #2](User-Tutorial-2.-Q-Learning-on-the-rain-car-environment): Using a Q-Learning agent on the rain-car test environment.
+  There are several tutorials in this wiki to learn how to use _Badger_:  
+    * [Tutorial #0](User-Tutorial-0.-Quick-walkthrough): Quick walk-trough  
+    * [Tutorial #1](User-Tutorial-1.-PID-controller-on-the-rain-car-environment): Using a controller on the rain-car test environment.  
+    * [Tutorial #2](User-Tutorial-2.-Q-Learning-on-the-rain-car-environment): Using a Q-Learning agent on the rain-car test environment.
 
-# Frequently Asked Questions by users
-A specific FAQ targeting end-users can be found [here](User-FAQ).
+# FAQ
+## Herd Agent
+### How do I start/stop the service if it's not running?
+- Windows: `Start->cmd (as Administrator) -> net start|stop herdagent`  
+- Linux: `sudo /etc/init.d/herd-agent-daemon start|stop`
 
-
+### What ports do I have to open for the agent to be reached?
+- _Windows_: The installer should add the needed rules to bypass the Windows firewall. To install the agent, just right-click in Visual Studio on _Installers/Herd Agent installer project->install_
+- _Linux_: No need to open any port. By default required ports are open.
