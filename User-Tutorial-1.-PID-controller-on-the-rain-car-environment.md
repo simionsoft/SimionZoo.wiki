@@ -151,3 +151,5 @@ We see that the oscillations are bigger the lower the _KP_ gain is. Below, some 
 Most interesting is that the look of the plots can be tuned by pressing _Settings_ (![Plot settings button](https://i.imgur.com/uROLC2e.png)) and then saved as a publication-ready _.eps_ vectorial image by pressing _Save_ (![Plot save button](https://i.imgur.com/2rxuBMp.png)).
 
 This is the end of this tutorial. Next, we will start using RL algorithms and covering more advanced aspects of the framework.
+
+Now, you can go to the [next tutorial](User-Tutorial-2.-Q-Learning-on-the-rain-car-environment).
