@@ -1,5 +1,7 @@
-# Programming style
+# Basic Git work-flow
+We use the `master` branch to release stable versions of the code. The `develop` branch features code in development which *must compile and pass all tests*. Please, do not push your changes before running locally all unit tests and batch building for all the configurations.
 
+# Programming style
 ## C++ code
 
 * Braces go in a new line, unless the content is so small that it's not worth the extra line. In any case, if the opening brace is in the same line as the instruction (for, if...), the closing one should too be in the same line.
