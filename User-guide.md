@@ -1,5 +1,5 @@
 # How does it work?
-SimionZoo provides two main applications for the end-user: *Badger* and the *Herd Agent* service/daemon. Experiments are designed in _Badger_, which sends them to be run by the slave machines running the _Herd Agent_ service. This means you have decide which machines will be used as slaves to actually run the experiments and which one will be used as master to design, send, monitor and analyze the results.
+SimionZoo provides two main applications for the end-user: *Badger* and the *Herd Agent* service/daemon. Experiments are designed in _Badger_, which sends them to be run by the slave machines running the _Herd Agent_ service. This means you have decide which machines will be used as slaves to actually run the experiments and which one will be used as master to design, send, monitor and analyze the results. The same machine can act as master and slave at the same time.
 
 # Installation
 Follow these steps to install SimionZoo:
@@ -15,7 +15,8 @@ Follow these steps to install SimionZoo:
 
     The service/daemon will start running as soon as you install them, and any time you boot the machine.
 
-3. Design, run and analyze experiments using *Badger* (the main app):
+# Start running experiments
+Now you can design, run and analyze experiments from the main app: *Badger*. There are two versions:
   * GUI: (`bin/Badger.exe`) _currently only for Windows x86/x64_
     There are several tutorials in this wiki to learn how to use _Badger_:  
       * [Tutorial #0](User-Tutorial-0.-Quick-walkthrough): Quick walk-trough  
