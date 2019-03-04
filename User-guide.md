@@ -21,7 +21,9 @@ Follow these steps to install SimionZoo:
       * [Tutorial #0](User-Tutorial-0.-Quick-walkthrough): Quick walk-trough  
       * [Tutorial #1](User-Tutorial-1.-PID-controller-on-the-rain-car-environment): Using a controller on the rain-car test environment.  
       * [Tutorial #2](User-Tutorial-2.-Q-Learning-on-the-rain-car-environment): Using a Q-Learning agent on the rain-car test environment.  
+
     The project files for the experiments in these tutorials can be found in `experiments/examples/tutorials`.
+
   * [Command-line Badger](Badger-Console---user-guide) (`bin/Badger-Console.exe`) _for Windows and Linux_
 
 # FAQ
