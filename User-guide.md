@@ -16,8 +16,14 @@ Follow these steps to install SimionZoo:
     The service/daemon will start running as soon as you install them, and any time you boot the machine.
 
 3. Design, run and analyze experiments using:
-  * [Badger GUI](Badger-GUI---user-guide) (`bin/Badger.exe`) _currently only for Windows x86/x64_
-  * [Command-line Badger](Badger-Console---user-guide) (`bin/Badger-Console.exe`) _for Windows and Linux_
+  * Badger
+    * using the GUI: (`bin/Badger.exe`) _currently only for Windows x86/x64_
+    * using the [Command-line Badger](Badger-Console---user-guide) (`bin/Badger-Console.exe`) _for Windows and Linux_
+
+  There are several tutorials to learn how to use _Badger_:
+  * [Tutorial #0](User-Tutorial-0.-Quick-walkthrough): Quick walk-trough
+  * [Tutorial #1](User-Tutorial-1.-PID-controller-on-the-rain-car-environment): Using a controller on the rain-car test environment.
+  * [Tutorial #2](User-Tutorial-2.-Q-Learning-on-the-rain-car-environment): Using a Q-Learning agent on the rain-car test environment.
 
 # Frequently Asked Questions by users
 A specific FAQ targeting end-users can be found [here](User-FAQ).
