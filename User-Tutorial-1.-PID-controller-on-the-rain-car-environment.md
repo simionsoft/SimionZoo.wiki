@@ -1,5 +1,5 @@
 # Prerrequisites
-* The obvious one: Download the [latest release](https://github.com/simionsoft/SimionZoo/releases), and install the Herd Agent on your own machine (or any other on your same subnet)
+* Download the [latest release](https://github.com/simionsoft/SimionZoo/releases), and install the Herd Agent on your own machine (or any other on your same subnet).
 
 # Objectives
 In this first tutorial, we will configure and run a simple experiment. We will start by using a simple Proportional Integrative Derivative controller (no Reinforcement Learning yet, please be patient! ;) on a very simple problem we designed for testing purposes: the rain-car problem. In this tutorial, we will cover the most basic aspects of _Badger_: experiment design, parameter forks, local and remote executions, and result analysis.
