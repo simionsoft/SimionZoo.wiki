@@ -9,7 +9,7 @@ The diagram below shows a simplified view of the experiment execution process:
 ![Distributed execution diagram](https://i.imgur.com/2FqP4oR.png)
 
 # Compiling the source code
-[[here|Compiling-the-source-code]] you have a guide to setup the development environment.
+[[Here|Compiling-the-source-code]] you have a guide to setup the development environment.
 
 # FAQ
 ## RLSimion
