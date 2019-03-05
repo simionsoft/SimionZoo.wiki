@@ -14,6 +14,8 @@ The following components need to be installed from the Visual Studio Installer i
   * GitHub Extension for Visual Studio (recommended)
   * Microsoft Visual Studio Installer Projects (only required to create the Windows Herd Agent installer)
 
+Additionally, developers need to install [Git LFS](https://git-lfs.github.com), which we use for storing big files such as the Ctnk libraries.
+
 ## Windows compilation
 All the C# projects and all the C++ projects targeting Windows (those without _-linux_ in the name) should compile straight-forward. Just select the target (Debug/Release and x64/x86), right-click on the solution and click on _Build solution_.
 
