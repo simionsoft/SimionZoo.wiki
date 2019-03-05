@@ -11,7 +11,7 @@ The following components need to be installed from the Visual Studio Installer i
   * Visual C++ for Linux Development
   * Visual C++ tools for CMake and Linux
   * Windows 10 SDK (10.0.17134.0) (or either retarget C++ projects)
-  * GitHub Extension for Visual Studio (recommended)
+  * GitHub Extension for Visual Studio (recommended, but using CLI Git should also work)
   * Microsoft Visual Studio Installer Projects (only required to create the Windows Herd Agent installer)
 
 Additionally, developers need to install [Git LFS](https://git-lfs.github.com), which we use for storing big files such as the Ctnk libraries.
