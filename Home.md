@@ -17,9 +17,8 @@ If you use our software in your research, we kindly ask you to reference [![DOI]
 
 # Acknowledgements
 The code features contributions from:
-  - Unai Tercero (Badger and Herd Agent)
-  - Asier Rodríguez (Bullet worlds)
-  - Alejandro Guerra (Badger and Herd Agent)
-  - Roland Zimmermann (Badger, OffPAC, INAC, Tile Coding, ... and all about CNTK and Deep RL)  
-
-Except a few fixes by others (check the commmits), the rest of the code has been written and is mantained by Borja Fernández-Gauna from the Group of Computational Intelligence at the University of the Basque Country (UPV/EHU), so any questions/suggestions can be directed to my email address: borja.fernandez'at'ehu.eus.
+- Unai Tercero (Badger and Herd Agent)
+- Asier Rodríguez (Bullet worlds)
+- Alejandro Guerra (Badger and Herd Agent)
+- Roland Zimmermann (Badger, OffPAC, INAC, Tile Coding, ... and all about CNTK and Deep RL) 
+- Borja Fernandez-Gauna (corresponding author: **borja.fernandez'at'ehu.eus**)
