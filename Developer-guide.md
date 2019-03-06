@@ -8,12 +8,10 @@ The diagram below shows a simplified view of the experiment execution process:
 
 ![Distributed execution diagram](https://i.imgur.com/2FqP4oR.png)
 
-# Compiling the source code
-[[Here|Compiling-the-source-code]] you have a guide to setup the development environment.
+# How do I compile and adapt the code?
+First, we suggest you follow [[this guide|Compiling-the-source-code]] to setup the development environment. Once you check that everything is compiling fine, you can start by taking a look at RLSimion's [API Reference](https://github.com/simionsoft/SimionZoo/blob/master/docs/RLSimion.md). There you will find the documentation of the most important classes involved and the methods.
 
-# FAQ
-## RLSimion
-### How do I create a new simulation environment (_World_)?
+# How do I create a new simulation environment (_World_)?
 You must implement a subclass from base class `DynamicModel` (`worlds/world.h`) that implements the following methods:
 - `constructor(ConfigNode* pParameters)`: used to construct and initialize the world.
   - *State variables* are defined by calling `addStateVariable(NAME,UNITS,MIN_VALUE,MAX_VALUE,CIRCULAR);`, where `NAME` is the name of the state variable, `UNITS` is the units in which the value of the variable is expressed, the range of values is given by `[MIN_VALUE,MAX_VALUE]` (_Note: use literal values so that the parser can parse them_), and `CIRCULAR` is a boolean that indicates whether it's a circular type of variable, such as angles (`false` if not given).
@@ -27,12 +25,12 @@ You also need to add the new subclass in the factory method DynamicWorld::getIns
 
 We recommend you take one of the existing worlds (i.e. `worlds/underwater-vehicle.cpp`) as a reference.
 
-### How do I create a new agent/controller (_Simion_)?
+# How do I create a new agent/controller (_Simion_)?
 You must implement a subclass of `Simion` (`simion.h`) that implements the following abstract methods:
 - `double selectAction(const State* s, Action* a);`. This is called every time-step so that the agent selects an action to execute. _s_ is the current state and the output action should be set to _a_ (the agent may give value only to a subset of the action variables). This method should return the probability by which the action was selected (currently ignored).
 - `double update(const State* s, const Action* a, const State* s_p, double r, double probability);`. This method is called to let the agent learn from an experience tuple `<s,a,s_p,r>` (probability should be ignored). It might be called more than once per time-step if _Experience-Replay_ is being used.
 
 You also need to add the new subclass in the factory method Simion::getInstance (more about this [here](RLSimion)).
 
-### Linux/Windows compilation
+# Will my changes to the code work with Linux and Windows?
 Since there is a different Visual Studio project for each target platform, new source files should be added to both projects to get the same features in both platforms.
