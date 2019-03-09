@@ -11,7 +11,7 @@ ViewModels inherit from _PropertyChangedBase _when they are to be used within a 
 This class encapsulates the information of a remote Herd agent: its IP address, its status, ....
 
 This information is stored in the ViewModel (HerdAgentViewModel):
-
+```
     public class HerdAgentViewModel : PropertyChangedBase
     {
       private HerdAgentInfo m_herdAgentInfo;
@@ -36,11 +36,12 @@ This information is stored in the ViewModel (HerdAgentViewModel):
         set { m_herdAgentInfo.state = value; NotifyOfPropertyChange(() => status); }
       }
     }
+```
 
 Notice that we use another convention to distinguish private variables (_m__ prefix) from the property (no prefix) which exposes the value.
 
 The View is named _HerdAgentView_ and contains the following:
-
+```
     <UserControl x:Class="Badger.Views.HerdAgentView" ...>
       <UserControl.Resources>
         <BooleanToVisibilityConverter x:Key="BoolToVis" />
@@ -56,6 +57,7 @@ The View is named _HerdAgentView_ and contains the following:
           </StackPanel>
       </Border>
     </UserControl>
+```
 
 Notice the bindings in bold letters. Most of the time, we simply bind a property to the view by setting some objects name: **x:Name="propertyName"**.
 
@@ -65,6 +67,7 @@ When we want to use a set of objects as the source of a visual object (ItemsCont
 
 For example, the class Shepherd stores a list of HerdAgents:
 
+```
     public class ShepherdViewModel : PropertyChangedBase
     {
       private BindableCollection <HerdAgentViewModel> m_herdAgentList= new BindableCollection<HerdAgentViewModel>();
@@ -73,7 +76,9 @@ For example, the class Shepherd stores a list of HerdAgents:
         get{return m_herdAgentList;}
       } //no set means it's read-only
     }
+```
 
 And we bind this list to the view by the name:
-
+```
     <ItemsControl x:Name="herdAgentList"/>
+```
