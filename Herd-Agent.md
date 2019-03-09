@@ -17,26 +17,29 @@ The agent listens to port _JobDispatcher.m_discoveryPortHerd_ and, when a _JobDi
 Once a client has a list of agents (which may be available or busy), it can send jobs to whichever agents it wants to use. The jobs are transmitted using an XML-based format via TCP using port _JobDipatcher.m_comPortHerd_. When a job request is received, the agent handles it in _HerdAgent.CommunicationCallback()_
 
 A job consists of a list of input files (to avoid sending over the same file more than once), a list of output files that are to be returned to the client after execution, and a list of tasks (commands).
-
-`public class Job`  
-`{`  
-`  public string name;`  
-`  public List<Task> tasks;`  
-`  public List<string> inputFiles;`  
-`  public List<string> outputFiles;`  
-`  public Dictionary<string, string> renameRules;`  
-`}`  
+```
+public class Job
+{
+  public string name;
+  public List<Task> tasks;
+  public List<string> inputFiles;  
+  public List<string> outputFiles;
+  public Dictionary<string, string> renameRules;
+}
+```
 
 Each job has a name, a list of input files (which are sent with the job request), and a list of output files which are expected to be output by the tasks and returned to the client. If an input file should be copied to a different location in the herd agent's folder structure, rename rules can be added to _renameRules_, where the key is the path to the input file to be renamed, and the value is the name to be given in the host machine (herd agent).
 Each of the tasks is run on a separate process.
 
-`public class Task`  
-`{`  
-`  public string exe;`  
-`  public string arguments;`  
-`  public string pipe;`  
-`  public string name;`  
-}`  
+```
+public class Task
+{ 
+  public string exe;
+  public string arguments;
+  public string pipe;
+  public string name;
+}
+```
 
 The path to the exe file to be executed is set in _exe_, its arguments in _arguments_, the name of the task in _name_, and the name of the pipe in _pipe_. This pipe can be used by the executable file to send updates on the progress to the local HerdAgent service. Because at the time we programmed the lowest layer of the agent, it wasn't clear whether pipes over TCP were supported, we chose to make the executable messages to the local herd agent, which then sends them to the client via TCP. The progress of all the tasks is sent via the same port with a different XML tag. All the output files from all the tasks are sent in the same message, _after_ all tasks have finished.
 
