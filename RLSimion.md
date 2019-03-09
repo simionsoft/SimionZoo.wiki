@@ -18,15 +18,16 @@ The scheme below represents a simplified UML diagram of the app and the classes 
 ## Basic algorithm
 Reinforcement Learning (RL) agents learn from interaction with the environment (world), following this basic algorithm
 
-    foreach(episode)
-      reset world
-      foreach(step)
-        s= world.state()
-        a= agent.selectAction()
-        r= world.executeAction(a)
-        s_p= world.state()
-        agent.update(s,a,s_p,r)
-
+```
+foreach(episode)
+  reset world
+    foreach(step)
+      s= world.state()
+      a= agent.selectAction()
+      r= world.executeAction(a)
+      s_p= world.state()
+      agent.update(s,a,s_p,r)
+```
 ## Experiment definition
 
 An experiment consists of a series of episodes, which may be used for training or evaluation. Usually, agents for a number of episodes and then the policy learned so far is evaluated (no learning occurs during evaluation). Once the number of training episodes is set (may be 0 if we only want to evaluate an agent/controller), it must be decided how often evaluations will be done (after how many training episodes), and finally, how many episodes will be used for evaluation. Certain worlds may require more complex evaluations: for example, when evaluating a wind-turbine controller we may want to measure performance with different wind speeds. In such cases, the following method must be called from the constructor of the world to override the default number of episodes per evaluation (1):
