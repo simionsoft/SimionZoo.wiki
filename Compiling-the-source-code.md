@@ -35,8 +35,6 @@ and OpenGL/FreeGlut-related dependencies:
 `sudo apt-get install libgl1-mesa-dev libglew-dev libxi-dev`  
 
 # About the source code
-If you want to adapt or extend the source code, we recommend you to begin reading the [Developer FAQ](Developer-FAQ).
-
 The folder structure of the project is described [[here|Folder structure]] and the basic programming rules are given [[programming rules|Programming rules]].
 
 [[Here| Visual Studio 2015 stuff]] you can find how to set directories in new projects and some Visual Studio 2015/2017-related stuff. A mini-tutorial on how to use GitHub from Visual Studio 2015/2017 [[here|GitHub from Visual Studio 2015]].
