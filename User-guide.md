@@ -17,7 +17,7 @@ Follow these steps to install SimionZoo:
 
 # Start running experiments
 Now you can design, run and analyze experiments from the main app: *Badger*. There are two versions:
-  * GUI: (`bin/Badger.exe`) _currently only for Windows x86/x64_
+  * GUI: (`bin/Badger.exe`) _currently only for Windows x86/x64_.
     There are several tutorials in this wiki to learn how to use _Badger_:  
       * [Tutorial #0](User-Tutorial-0.-Quick-walkthrough): Quick walk-trough  
       * [Tutorial #1](User-Tutorial-1.-PID-controller-on-the-rain-car-environment): Using a controller on the rain-car test environment.  
@@ -25,7 +25,7 @@ Now you can design, run and analyze experiments from the main app: *Badger*. The
 
     The project files for the experiments in these tutorials can be found in `experiments/examples/tutorials`.
 
-  * [Command-line Badger](Badger-Console---user-guide) (`bin/Badger-Console.exe`) _for Windows and Linux_
+  * [Command-line Badger](Badger-Console---user-guide) (`bin/Badger-Console.exe`) _for Windows and Linux_.
 
 # FAQ
 ## Herd Agent
@@ -34,5 +34,5 @@ Now you can design, run and analyze experiments from the main app: *Badger*. The
 - Linux: `sudo /etc/init.d/herd-agent-daemon start|stop`
 
 ### What ports do I have to open for the agent to be reached?
-- _Windows_: The installer should add the needed rules to bypass the Windows firewall. To install the agent, just right-click in Visual Studio on _Installers/Herd Agent installer project->install_
+- _Windows_: The installer should add the needed rules to bypass the Windows firewall. To install the agent, just right-click in Visual Studio on _Installers/Herd Agent installer project->install_.
 - _Linux_: No need to open any port. By default required ports are open.
