@@ -4,6 +4,7 @@
 # Objectives
 Using the same environment, we will set up an Actor-Critic agent and try to make it learn the control of the car. The main difference of Actor-Critic agents with respect to Q-Learning agents is that the output of the agent is continuous, whereas the output of Q-Learning and similar agents is a discretization of the continuous action space. We will review some of the following concepts:
 - Noise functions
+- Time-dependent parameters (schedules)
 - Initializing the policy learned by an actor using a controller
 - Using two sets of weights (_Freeze-Target-Function_) for improved stability in the learning process
 
@@ -40,6 +41,8 @@ Set `Policy-Learner = CACLA` with `Alpha = (Constant) 0.1`, `Policy = Determinis
 Select `Critic = TD-Lambda` without eligibility traces and `Alpha = (Constant) 0.001`. The critic's gain should be at least an order of magnitude lower than policy learning gain. In general, we will always set the initial value of the function to `0.0`.
 
 ### Adjust the exploration noise-signal
-Next, we will get back to the _Exploration-Noise_ parameters and adjust them visually. To see the effect of the noise signal on the exploration of the agent, we will temporarily disable evaluation episodes (`Episode/Eval-Freq = 0`). Now, back to the parameters in _Exploration-Noise_. `Mu` is the average value of the output, so we will usually set it to zero so that the output of the noise signal moves around the zero value. 'Sigma' determines the volatility of the signal (how far it strays from the mean value) and 'Theta' the rate by which the noise tends to return to the mean value. Let's start by setting them to `Sigma = 0.1` and `Theta = 1.0` without scaling the output (`Scale = (Constant) 1`).
+Next, we will get back to the _Exploration-Noise_ parameters and adjust them visually. To see the effect of the noise signal on the exploration of the agent, we will temporarily disable evaluation episodes (`Episode/Eval-Freq = 0`). Now, back to the parameters in _Exploration-Noise_. `Mu` is the average value of the output, so we will usually set it to zero so that the output of the noise signal moves around the zero value. 'Sigma' determines the volatility of the signal (how far it strays from the mean value) and 'Theta' the rate by which the noise tends to return to the mean value. Let's start by setting them to `Sigma = 0.1` and `Theta = 0.5` without scaling the output (`Scale = (Constant) 1`).
 
-Now, run the experiment locally to see the behavior of the agent.
+There is no absolute rule to adjust the noise, but we want exploration to move the car forward and back covering most of the state-action space so that the agent can learn the task. If we run the experiment locally we can see that the car moves, so we will accept the noise settings.
+
+Usually, we want a higher degree of exploration at the beginning of an experiment when agents have no knowledge on the domain. As the agent gains knowledge on the task, we usually the degree of exploration to decay. To do this, we will use the _Scale_ parameter. Instead of using a constant value, we will use `Scale = Simple-Linear-Decay` with `Initial-Value = 1.0` and `End-Value = 0.0`. This will multiply the noise signal by the initial value (`1.0`) at the beginning of the experiment. The multiplying factor will decay linearly until it reaches the final value (`0.0`) when the experiment ends. Of course, no exploration will be done in evaluation episodes.
