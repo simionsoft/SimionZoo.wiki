@@ -1,5 +1,5 @@
 # Prerrequisites
-* We strongly recommend doing [Tutorial #1](User-Tutorial-1.-PID-controller-on-the-rain-car-environment) beforing this.
+* We strongly recommend doing [Tutorial #1](User-Tutorial-1.-PID-controller-on-the-rain-car-environment) before this one.
 
 # Objectives
 We will work on the same environment we used in the last tutorial, the rain-car problem, and we will configure a Q-Learning learner (finally, some Reinforcement Learning!) to learn the control of the car. Some of the things we will review in this tutorial are:
