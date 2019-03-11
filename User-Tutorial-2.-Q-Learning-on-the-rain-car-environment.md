@@ -1,4 +1,4 @@
-# Prerrequisites
+# Prerequisites
 * We strongly recommend doing [Tutorial #1](User-Tutorial-1.-PID-controller-on-the-rain-car-environment) before this one.
 
 # Objectives
