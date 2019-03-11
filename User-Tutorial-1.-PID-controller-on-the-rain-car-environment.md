@@ -1,4 +1,4 @@
-# Prerrequisites
+# Prerequisites
 * Download the [latest release](https://github.com/simionsoft/SimionZoo/releases), and install the Herd Agent on your own machine (or any other on your same subnet).
 
 # Objectives
