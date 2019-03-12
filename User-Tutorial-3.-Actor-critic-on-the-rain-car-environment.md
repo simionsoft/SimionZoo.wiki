@@ -55,3 +55,25 @@ In this experiment, we will fork three parameters:
 - `Actor/Alpha = (Constant) 0.001, 0.0005, 0.0001`
 - `Actor/Scale(Schedule = Simple-Linear-Decay)/Initial-Value = 1, 0.1, 0.01`
 - `Critic/Alpha = (Constant) 0.1, 0.05, 0.01`
+
+## Run the experiment
+After clicking _Launch_, the `27` experimental units (3 forks with 3 values each = `3*3*3 = 27`) will be executed.
+
+## Analyse the results
+Once all the experimental units have finished, we can switch to the _Reports_ tab. Select these variables:
+- `position-deviation (Last Evaluation)`
+- `acceleration (Last Evaluation)`
+- `reward (Last Evaluation / Evaluation Averages)`
+
+Now, we will enable `Limit Tracks` to see only those which performed best. In its parameter section, we will select the three tracks (experimental units) with the highest average reward in the evaluation episodes:
+- `Maximum Number = 3`
+- `Track selection = Max / reward / Last evaluation`
+
+This query will create a report with these images:
+
+![Evaluation average rewards](https://i.imgur.com/eKSz8vO.png)
+![Last episode - position deviation](https://i.imgur.com/KRDeEFU.png)
+![Last episode - acceleration](https://i.imgur.com/BrwG0vy.png)
+![Last episode - reward](https://i.imgur.com/17tVusI.png)
+
+The track in green is clearly the only one which learned how to reach the goal position and stay within the area where a positive reward is obtained.
