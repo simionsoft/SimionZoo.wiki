@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/1y4p7Jy.png" width="128">
+![Badger logo](https://i.imgur.com/1y4p7Jy.png)
 
 Command-line version of Badger (currently it only features a subset of features).
 
