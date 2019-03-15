@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/w7AAl3b.png" width="128">
+![RLSimion logo](https://i.imgur.com/w7AAl3b.png)
 
 RLSimion is a C++ app that allows to use Reinforcement Learning algorithms on continuous control problems. It features several built-in **simulated environments** with their visualizations ([here](simulated-worlds)) and **controllers/RL agents** ([here](Controllers-and-agents)).
 
