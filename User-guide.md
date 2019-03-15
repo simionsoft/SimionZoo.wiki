@@ -4,7 +4,7 @@ SimionZoo provides two main applications for the end-user: *Badger* and the *Her
 # Installation
 Follow these steps to install SimionZoo:
 
-1. Download the binaries [here](../releases/latest). It includes both Windows and Linux binaries.
+1. Download the binaries [here](https://github.com/simionsoft/SimionZoo/releases/latest). It includes both Windows and Linux binaries.
 
 2. Install the Herd Agent service in the machines you want to use to run the experiments (might be the same computer you use to design/monitor them) using either:
 
