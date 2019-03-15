@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/1y4p7Jy.png" width="128">
+![Badger logo](https://i.imgur.com/1y4p7Jy.png)
 
 This C# app enables the user to:
   * Generate the configuration file of a Simion app taking as input the definitions of all the classes and parameters using a GUI.
