@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/4fKGpc2.png" width="128">
+![Herd Agent logo](https://i.imgur.com/4fKGpc2.png)
 
 The Herd Agent is a Windows service/Linux daemon that executes jobs sent from a client (i.e, Badger) and, once the job is finished, returns the results to the client.
 
