@@ -32,5 +32,5 @@ Now you can design, run and analyze experiments from the main app: *Badger*. The
 - _Linux_: `sudo /etc/init.d/herd-agent-daemon start|stop`
 
 ### What ports do I have to open for the agent to be reached?
-- _Windows_: The installer should add the needed rules to bypass the Windows firewall. To install the agent, just right-click in Visual Studio on _Installers/Herd Agent installer project->install_.
+- _Windows_: The installer should add the needed rules to bypass the Windows firewall. To install the agent, just right-click in Visual Studio on `Installers/Herd Agent installer project->install`.
 - _Linux_: No need to open any port. By default required ports are open.
