@@ -22,9 +22,7 @@ Now you can design, run and analyze experiments from the main app: *Badger*. The
    * [Tutorial #1](User-Tutorial-1.-PID-controller-on-the-rain-car-environment): Using a PID controller on the rain-car test environment.  
    * [Tutorial #2](User-Tutorial-2.-Q-Learning-on-the-rain-car-environment): Using a Q-Learning agent on the rain-car test environment.  
    * [Tutorial #3](User-Tutorial-3.-Actor-critic-on-the-rain-car-environment): Using an Actor/Critic agent on the rain-car test environment.  
-
-    The project files for the experiments in these tutorials can be found in `experiments/examples/tutorials`.
-
+   The project files for the experiments in these tutorials can be found in `experiments/examples/tutorials`.
 * [Command-line Badger](Badger-Console---user-guide) (`bin/Badger-Console.exe`) _for Windows and Linux_.
 
 # FAQ
