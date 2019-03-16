@@ -4,29 +4,28 @@ SimionZoo provides two main applications for the end-user: *Badger* and the *Her
 # Installation
 Follow these steps to install SimionZoo:
 
-1. Download the binaries [here](https://github.com/simionsoft/SimionZoo/releases/latest). It includes both Windows and Linux binaries.
+* Download the binaries [here](https://github.com/simionsoft/SimionZoo/releases/latest). It includes both Windows and Linux binaries.
 
-2. Install the Herd Agent service in the machines you want to use to run the experiments (might be the same computer you use to design/monitor them) using either:
+* Install the Herd Agent service in the machines you want to use to run the experiments (might be the same computer you use to design/monitor them) using either:
 
   * Windows x86/x64 service (`bin/HerdAgentInstaller.msi`)
-  * Linux x64 daemon installer:  
-    `sudo chmod 770 bin/HerdAgentInstaller-linux.sh`  
-    `sudo bin/HerdAgentInstaller-linux.sh`  
-
-    The service/daemon will start running as soon as you install them, and any time you boot the machine.
-
+  * Linux x64 daemon installer. The service/daemon will start running as soon as you install them, and any time you boot the machine:
+```
+sudo chmod 770 bin/HerdAgentInstaller-linux.sh
+sudo bin/HerdAgentInstaller-linux.sh
+```
 # Start running experiments
 Now you can design, run and analyze experiments from the main app: *Badger*. There are two versions:
-  * GUI: (`bin/Badger.exe`) _currently only for Windows x86/x64_.
-    There are several tutorials in this wiki to learn how to use _Badger_:  
-      * [Tutorial #0](User-Tutorial-0.-Quick-walkthrough): Quick walk-trough  
-      * [Tutorial #1](User-Tutorial-1.-PID-controller-on-the-rain-car-environment): Using a PID controller on the rain-car test environment.  
-      * [Tutorial #2](User-Tutorial-2.-Q-Learning-on-the-rain-car-environment): Using a Q-Learning agent on the rain-car test environment.  
-      * [Tutorial #3](User-Tutorial-3.-Actor-critic-on-the-rain-car-environment): Using an Actor/Critic agent on the rain-car test environment.  
+* GUI: (`bin/Badger.exe`) _currently only for Windows x86/x64_.
+   There are several tutorials in this wiki to learn how to use _Badger_:  
+   * [Tutorial #0](User-Tutorial-0.-Quick-walkthrough): Quick walk-trough  
+   * [Tutorial #1](User-Tutorial-1.-PID-controller-on-the-rain-car-environment): Using a PID controller on the rain-car test environment.  
+   * [Tutorial #2](User-Tutorial-2.-Q-Learning-on-the-rain-car-environment): Using a Q-Learning agent on the rain-car test environment.  
+   * [Tutorial #3](User-Tutorial-3.-Actor-critic-on-the-rain-car-environment): Using an Actor/Critic agent on the rain-car test environment.  
 
     The project files for the experiments in these tutorials can be found in `experiments/examples/tutorials`.
 
-  * [Command-line Badger](Badger-Console---user-guide) (`bin/Badger-Console.exe`) _for Windows and Linux_.
+* [Command-line Badger](Badger-Console---user-guide) (`bin/Badger-Console.exe`) _for Windows and Linux_.
 
 # FAQ
 ## Herd Agent
