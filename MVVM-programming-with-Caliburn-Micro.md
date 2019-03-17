@@ -4,7 +4,7 @@ Caliburn Micro uses conventions to help finding the right view for a view-model:
 
 In general, we have only used ViewModels and Views, not Models. We use ViewModels to store all the variables and the logic used in a class. The View handles how to display the information in the ViewModel and consists of a XAML file. The View contains bindings (references) to the ViewModel.
 
-ViewModels inherit from _PropertyChangedBase _when they are to be used within a window, or, if they are going to be used as a window, from _Screen_.
+ViewModels inherit from _PropertyChangedBase_ when they are to be used within a window, or, if they are going to be used as a window, from _Screen_.
 
 ## Example: HerdAgent
 
@@ -59,7 +59,7 @@ The View is named _HerdAgentView_ and contains the following:
     </UserControl>
 ```
 
-Notice the bindings in bold letters. Most of the time, we simply bind a property to the view by setting some objects name: **x:Name="propertyName"**.
+Notice the bindings in bold letters. Most of the time, we simply bind a property to the view by setting some objects name: *x:Name="propertyName"*.
 
 ## Another example: Shepherd
 
