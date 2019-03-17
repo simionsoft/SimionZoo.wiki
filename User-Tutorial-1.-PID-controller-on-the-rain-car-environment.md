@@ -110,7 +110,7 @@ On the header, we can give this fork an alias (i.e., if we are to fork to parame
 We will use set three different values: `1.0`, `0.5` and `0.1`. Note that the number beside the name of the experiment on the header tab has been updated to `(3)`. This means that this experiment will result in three experimental units, that is, three different combinations of parameters.
 
 ## Remote execution
-To execute all three experimental units concurrently (if possible, depending on the available hardware resources), we must press the _Launch_button on the top:
+To execute all three experimental units concurrently (if possible, depending on the available hardware resources), we must press the _Launch_ button on the top:
 
 ![Launch button](https://i.imgur.com/HjJvDF9.png)
 
@@ -133,7 +133,7 @@ This is a very short experiment with only one evolution episode. This means that
 We can see the complete log files of each experimental unit if we press on one of the _Flask_ icons (![Flask icon](https://i.imgur.com/NZHzSaA.png)).
 
 # Analysis of the results
-We next press the _Reports_ button (![Reports button](https://i.imgur.com/HUiiXkg.png)) and Badger will swicth to the _Reports tab:
+We next press the _Reports_ button (![Reports button](https://i.imgur.com/HUiiXkg.png)) and Badger will swicth to the _Reports_ tab:
 
 ![Badger reports](https://i.imgur.com/uDMjlv2.png)
 
