@@ -1,8 +1,8 @@
 # Main apps
 These are the main apps in this project:
-  - [[Badger]]: C# GUI app that allows the user to design, run and analyze experiments.
-  - [[Herd Agent]]: C# service/daemon process that is installed in the slave machines to receive job requests, run them and return the results.
-  - [[RLSimion]]: C++ executable that does the actual simulation and Reinforcement Learning process. As input, it receives an XML file with the parameters of the experiment. As output, it generates log files and, if asked to, visualizes the experiment in real time.
+- [[Badger]]: C# GUI app that allows the user to design, run and analyze experiments.
+- [[Herd Agent]]: C# service/daemon process that is installed in the slave machines to receive job requests, run them and return the results.
+- [[RLSimion]]: C++ executable that does the actual simulation and Reinforcement Learning process. As input, it receives an XML file with the parameters of the experiment. As output, it generates log files and, if asked to, visualizes the experiment in real time.
 
 The diagram below shows a simplified view of the experiment execution process:
 
@@ -14,8 +14,8 @@ First, we suggest you follow [[this guide|Compiling-the-source-code]] to setup t
 # How do I create a new simulation environment (_World_)?
 You must implement a subclass from base class `DynamicModel` (`worlds/world.h`) that implements the following methods:
 - `constructor(ConfigNode* pParameters)`: used to construct and initialize the world.
-  - *State variables* are defined by calling `addStateVariable(NAME,UNITS,MIN_VALUE,MAX_VALUE,CIRCULAR);`, where `NAME` is the name of the state variable, `UNITS` is the units in which the value of the variable is expressed, the range of values is given by `[MIN_VALUE,MAX_VALUE]` (_Note: use literal values so that the parser can parse them_), and `CIRCULAR` is a boolean that indicates whether it's a circular type of variable, such as angles (`false` if not given).
-  - *Action variables* are similarly defined calling `addActionVariable(NAME,UNITS,MIN_VALUE,MAX_VALUE);`
+  - *State variables* are defined by calling `addStateVariable(NAME, UNITS, MIN_VALUE, MAX_VALUE, CIRCULAR);`, where `NAME` is the name of the state variable, `UNITS` is the units in which the value of the variable is expressed, the range of values is given by `[MIN_VALUE, MAX_VALUE]` (_Note: use literal values so that the parser can parse them_), and `CIRCULAR` is a boolean that indicates whether it's a circular type of variable, such as angles (`false` if not given).
+  - *Action variables* are similarly defined calling `addActionVariable(NAME, UNITS, MIN_VALUE, MAX_VALUE);`
   - Parameter templates in `parameters.h` can be used so that they can be configured from Badger at design time.
   - To inform the code parser that this class implements a world, the following macro should be included: `METADATA("World", WORLD-NAME);`, where WORLD-NAME is the name given to the world (shown in the GUI).
 - `void reset(State *s);`: called at the beginning of an episode to initialize the world. State variables in _s_ can be randomly initialized or reset to some initial state of the system.
