@@ -27,11 +27,11 @@ From this window, the user can design experiments from scratch, load, save and l
 The objects in the experiment editing window are organized as described in [[Badger object hierarchy]].
 
 ## Monitor window
-In this window, the user can send to Herd Agents jobs to be executed remotely. The user can select which agents to use, view their state and follow the progress, performance and messages logged by the experiments being run. This window is documented [[here|Badger.ExperimentMonitor]].
+In this window, the user can send to Herd Agents jobs to be executed remotely. The user can select which agents to use, view their state and follow the progress, performance and messages logged by the experiments being run.
 
 ![Monitor](https://i.imgur.com/LHsTwo4.png)
 
 ## Report viewer
-After an experiment is run, the user can easily analyse the results of an experiment, which are organised using the forks in the experiment. Further documentation can be found [[here|Badger.ReportViewer]].
+After an experiment is run, the user can easily analyse the results of an experiment, which are organised using the forks in the experiment.
 
 ![Report viewer](https://i.imgur.com/y1Sgy1I.png)
